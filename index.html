@@ -4,6 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>ee — Macro × Micro Economics</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#EFEFED">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="ee">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,12 +101,13 @@
               <span class="text-[11px] font-bold text-blue-600 tracking-wider uppercase">AI BRIEFING</span>
             </div>
             <p id="detail-thesis" class="text-xs text-satin-dark/90 leading-relaxed font-normal relative z-10"></p>
+            <p class="text-[10px] text-satin-muted mt-3 relative z-10">AI가 생성한 요약이며 투자 조언이 아닙니다.</p>
           </div>
         </div>
       </div>
     </main>
 
-    <footer class="z-20 flex justify-center items-center py-4 space-x-3 bg-transparent">
+    <footer class="z-20 flex justify-center items-center py-4 space-x-3 bg-transparent" style="padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));">
       <button id="dot-0" onclick="goToPage(0)" class="w-2 h-2 rounded-full bg-satin-dark transition-all duration-300 opacity-100"></button>
       <button id="dot-1" onclick="goToPage(1)" class="w-2 h-2 rounded-full bg-satin-dark transition-all duration-300 opacity-30"></button>
     </footer>
@@ -492,6 +500,10 @@
     document.addEventListener('visibilitychange', () => { if (!document.hidden) checkDayChanged(); });
     window.addEventListener('focus', checkDayChanged);
     setInterval(checkDayChanged, 60000);
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => {}); });
+    }
 
     window.onload = async function () {
       await loadLiveBriefingData();
