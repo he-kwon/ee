@@ -43,8 +43,8 @@
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-    .lens-scroll-container { scroll-snap-type: y mandatory; scroll-behavior: smooth; overscroll-behavior: contain; }
-    .lens-node { scroll-snap-align: center; scroll-snap-stop: always; will-change: transform, opacity; transform-origin: 50% 50%; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    .lens-scroll-container { touch-action: none; overscroll-behavior: contain; }
+    .lens-node { will-change: transform, opacity; transform-origin: 50% 50%; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
     /* TODAY anchor */
     .today-plate { position: absolute; left: -8px; right: -8px; top: 0; bottom: 0; border-radius: 18px; background: rgba(255,255,255,0.55); border: 1px solid rgba(28,27,34,0.08); box-shadow: 0 6px 18px -8px rgba(28,27,34,0.25); z-index: -1; pointer-events: none; }
     .today-ring { position: absolute; inset: -6px; border-radius: 9999px; border: 1px solid rgba(28,27,34,0.35); animation: ringPulse 2.4s ease-out infinite; pointer-events: none; }
@@ -78,7 +78,7 @@
         <section class="w-[50%] h-full flex flex-col pt-1 pb-2 overflow-hidden relative">
           <div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-satin-dark/20 -translate-x-1/2 pointer-events-none z-0"></div>
           <button id="today-chip" onclick="scrollToToday()" class="hidden absolute left-1/2 -translate-x-1/2 z-20 px-2.5 py-1 rounded-full bg-satin-dark text-white text-[9px] font-bold tracking-widest shadow-lg active:scale-95 transition-transform"></button>
-          <div id="lens-timeline-scroll" onscroll="updateLensPhysics()" class="lens-scroll-container w-full h-full overflow-y-auto no-scrollbar relative px-6 z-10">
+          <div id="lens-timeline-scroll" class="lens-scroll-container w-full h-full overflow-y-hidden no-scrollbar relative px-6 z-10">
             <div class="h-[38vh] w-full shrink-0"></div>
             <div id="macro-nodes" class="space-y-7 relative z-10"></div>
             <div class="h-[38vh] w-full shrink-0"></div>
@@ -389,81 +389,243 @@
     function updateLensPhysics() {
       if (lensAnimationScheduled) return;
       lensAnimationScheduled = true;
-      requestAnimationFrame(() => {
-        lensAnimationScheduled = false;
-        const sc = document.getElementById('lens-timeline-scroll');
-        const wrap = document.getElementById('macro-nodes');
-        if (!sc || !wrap) return;
+      requestAnimationFrame(() => { lensAnimationScheduled = false; computeLens(); });
+    }
 
-        // 변형(transform)이 걸리기 전의 "레이아웃 위치"로 계산해서 프레임마다 흔들리지 않게 함
-        const half = sc.clientHeight / 2;
-        const viewCenter = sc.scrollTop + half;
-        const base = wrap.offsetTop;
+    function computeLens() {
+      const sc = document.getElementById('lens-timeline-scroll');
+      const wrap = document.getElementById('macro-nodes');
+      if (!sc || !wrap) return;
 
-        let closest = null, closestAbs = Infinity, todayRaw = null;
+      // 변형(transform)이 걸리기 전의 "레이아웃 위치"로 계산해서 프레임마다 흔들리지 않게 함
+      const half = sc.clientHeight / 2;
+      const st = scroller.mode !== 'idle' ? scroller.pos : sc.scrollTop;
+      const viewCenter = st + half;
+      const base = wrap.offsetTop;
 
-        sc.querySelectorAll('.lens-node').forEach((node) => {
-          const nodeCenter = base + node.offsetTop + node.offsetHeight / 2;
-          const raw = (nodeCenter - viewCenter) / half;
-          const d = Math.max(-1, Math.min(1, raw));
-          const absD = Math.abs(d);
-          const sign = d < 0 ? -1 : 1;
-          const ease = Math.cos(absD * Math.PI / 2); // 중앙 1 → 끝 0
+      let closest = null, closestAbs = Infinity, todayRaw = null;
 
-          const rotX = -sign * Math.pow(absD, 1.1) * LENS.maxRotate;
-          const scale = LENS.minScale + (1 - LENS.minScale) * ease; // 최대 1.0 (확대하지 않아 글자가 선명함)
-          const ty = -sign * absD * absD * LENS.pull;
-          const tz = -(1 - ease) * LENS.push;
+      sc.querySelectorAll('.lens-node').forEach((node) => {
+        const nodeCenter = base + node.offsetTop + node.offsetHeight / 2;
+        const raw = (nodeCenter - viewCenter) / half;
+        const d = Math.max(-1, Math.min(1, raw));
+        const absD = Math.abs(d);
+        const sign = d < 0 ? -1 : 1;
+        const ease = Math.cos(absD * Math.PI / 2); // 중앙 1 → 끝 0
 
-          node.style.transform = `perspective(${LENS.perspective}px) translate3d(0, ${ty.toFixed(1)}px, ${tz.toFixed(1)}px) rotateX(${rotX.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
-          node.style.opacity = (LENS.minOpacity + (1 - LENS.minOpacity) * Math.pow(ease, 1.4)).toFixed(3);
+        const rotX = -sign * Math.pow(absD, 1.1) * LENS.maxRotate;
+        const scale = LENS.minScale + (1 - LENS.minScale) * ease; // 최대 1.0 (확대하지 않아 글자가 선명함)
+        const ty = -sign * absD * absD * LENS.pull;
+        const tz = -(1 - ease) * LENS.push;
 
-          if (Math.abs(raw) < closestAbs) { closestAbs = Math.abs(raw); closest = node; }
-          if (node.dataset.today === '1') todayRaw = raw;
-        });
+        node.style.transform = `perspective(${LENS.perspective}px) translate3d(0, ${ty.toFixed(1)}px, ${tz.toFixed(1)}px) rotateX(${rotX.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+        node.style.opacity = (LENS.minOpacity + (1 - LENS.minOpacity) * Math.pow(ease, 1.4)).toFixed(3);
 
-        // 중앙에 오는 항목이 바뀔 때마다 "틱", TODAY를 지날 때는 더 강한 "탁"
-        if (closest) {
-          if (lastCenteredId === null) {
-            lastCenteredId = closest.id;
-          } else if (closest.id !== lastCenteredId) {
-            lastCenteredId = closest.id;
-            if (!programmaticScroll) {
-              if (closest.dataset.today === '1') { haptic('strong'); hitAnchor(); }
-              else haptic('light');
-            }
+        if (Math.abs(raw) < closestAbs) { closestAbs = Math.abs(raw); closest = node; }
+        if (node.dataset.today === '1') todayRaw = raw;
+      });
+
+      // 중앙에 오는 항목이 바뀔 때마다 "틱", TODAY를 지날 때는 더 강한 "탁"
+      if (closest) {
+        if (lastCenteredId === null) {
+          lastCenteredId = closest.id;
+        } else if (closest.id !== lastCenteredId) {
+          lastCenteredId = closest.id;
+          if (!programmaticScroll) {
+            if (closest.dataset.today === '1') { haptic('strong'); hitAnchor(); }
+            else haptic('light');
           }
         }
+      }
 
-        // TODAY가 화면 밖이면 가장자리에 "↑ TODAY / ↓ TODAY" 닻 버튼 표시
-        const chip = document.getElementById('today-chip');
-        if (chip) {
-          if (todayRaw !== null && Math.abs(todayRaw) > 0.9) {
-            const up = todayRaw < 0;
-            chip.textContent = up ? '↑ TODAY' : '↓ TODAY';
-            chip.classList.toggle('top-2', up);
-            chip.classList.toggle('bottom-2', !up);
-            chip.classList.remove('hidden');
-          } else {
-            chip.classList.add('hidden');
-          }
+      // TODAY가 화면 밖이면 가장자리에 "↑ TODAY / ↓ TODAY" 닻 버튼 표시
+      const chip = document.getElementById('today-chip');
+      if (chip) {
+        if (todayRaw !== null && Math.abs(todayRaw) > 0.9) {
+          const up = todayRaw < 0;
+          chip.textContent = up ? '↑ TODAY' : '↓ TODAY';
+          chip.classList.toggle('top-2', up);
+          chip.classList.toggle('bottom-2', !up);
+          chip.classList.remove('hidden');
+        } else {
+          chip.classList.add('hidden');
         }
+      }
+    }
+
+    /* ---------- scroll engine: 관성(inertia) + TODAY 닻 ----------
+       브라우저 기본 스크롤 대신 직접 물리 계산을 해요. 숫자만 바꿔서 손맛을 조절하세요.
+       decay       : 기본 마찰 (클수록 빨리 멈춤, 작을수록 오래 미끄러짐)
+       todayDrag   : TODAY 근처에서 추가되는 마찰 → 클수록 TODAY에서 확 느려짐
+       todayRange  : TODAY가 영향을 주는 범위(px)
+       todayPull   : TODAY가 끌어당기는 힘
+       settleSpeed : 멈출 때 항목 중앙에 자리 잡는 속도
+       travelSpeed : 버튼으로 TODAY로 이동할 때 속도 (작을수록 천천히)
+       stopSpeed   : 이 속도(px/s) 아래로 내려가면 자리 잡기 시작
+       wheelBoost  : 마우스 휠 감도(PC용) */
+    const INERTIA = { decay: 3.6, todayDrag: 16, todayRange: 80, todayPull: 40, settleSpeed: 12, travelSpeed: 5, stopSpeed: 45, maxVelocity: 3200, wheelBoost: 6 };
+
+    const scroller = { mode: 'idle', pos: 0, vel: 0, target: 0, speed: 12, raf: 0, last: 0, max: 0, snaps: [], todayY: null };
+
+    function prepareScroller() {
+      const sc = document.getElementById('lens-timeline-scroll');
+      const wrap = document.getElementById('macro-nodes');
+      scroller.max = Math.max(0, sc.scrollHeight - sc.clientHeight);
+      scroller.pos = sc.scrollTop;
+      scroller.snaps = [];
+      scroller.todayY = null;
+      sc.querySelectorAll('.lens-node').forEach((n) => {
+        const y = Math.min(scroller.max, Math.max(0, wrap.offsetTop + n.offsetTop + n.offsetHeight / 2 - sc.clientHeight / 2));
+        scroller.snaps.push(y);
+        if (n.dataset.today === '1') scroller.todayY = y;
       });
     }
 
-    function scrollToToday() {
-      const idx = macroEvents.findIndex((e) => e.status === 'today');
-      if (idx === -1) return;
-      const node = document.getElementById(`node-${idx}`);
+    function applyPos(y) {
       const sc = document.getElementById('lens-timeline-scroll');
-      const wrap = document.getElementById('macro-nodes');
-      if (!node || !sc || !wrap) return;
-      programmaticScroll = true;
-      clearTimeout(programmaticTimer);
-      programmaticTimer = setTimeout(() => { programmaticScroll = false; hitAnchor(); }, 800);
-      const target = wrap.offsetTop + node.offsetTop + node.offsetHeight / 2 - sc.clientHeight / 2;
-      sc.scrollTo({ top: target, behavior: 'smooth' });
+      scroller.pos = Math.min(scroller.max, Math.max(0, y));
+      sc.scrollTop = scroller.pos;
+      computeLens();
     }
+
+    function pickSnap(pos) {
+      if (scroller.todayY !== null && Math.abs(scroller.todayY - pos) < INERTIA.todayRange * 0.9) return scroller.todayY;
+      let best = scroller.snaps.length ? scroller.snaps[0] : pos, bd = Infinity;
+      scroller.snaps.forEach((y) => { const d = Math.abs(y - pos); if (d < bd) { bd = d; best = y; } });
+      return best;
+    }
+
+    function startLoop() {
+      if (!scroller.raf) {
+        scroller.last = performance.now();
+        scroller.raf = requestAnimationFrame(scrollerFrame);
+      }
+    }
+
+    function stopScroller() {
+      cancelAnimationFrame(scroller.raf);
+      scroller.raf = 0;
+      scroller.mode = 'idle';
+      scroller.vel = 0;
+    }
+
+    function finishScroll() {
+      scroller.mode = 'idle';
+      scroller.vel = 0;
+      if (programmaticScroll) { programmaticScroll = false; hitAnchor(); }
+    }
+
+    function scrollerFrame(t) {
+      const s = scroller;
+      s.raf = 0;
+      const dt = Math.min(0.04, Math.max(0.001, (t - s.last) / 1000));
+      s.last = t;
+
+      if (s.mode === 'momentum') {
+        let drag = INERTIA.decay;
+        if (s.todayY !== null) {
+          const d = s.todayY - s.pos;
+          const g = Math.exp(-Math.pow(d / INERTIA.todayRange, 2)); // TODAY 근처일수록 1
+          drag += INERTIA.todayDrag * g;               // TODAY 근처에서 더 큰 마찰
+          s.vel += INERTIA.todayPull * d * g * dt;     // TODAY 쪽으로 살짝 끌어당김
+        }
+        s.vel *= Math.exp(-drag * dt);
+        applyPos(s.pos + s.vel * dt);
+        if (s.pos <= 0 || s.pos >= s.max) s.vel = 0;
+        if (Math.abs(s.vel) < INERTIA.stopSpeed) {
+          s.mode = 'settle';
+          s.speed = INERTIA.settleSpeed;
+          s.target = pickSnap(s.pos);
+        }
+      } else if (s.mode === 'settle') {
+        const k = 1 - Math.exp(-s.speed * dt);
+        applyPos(s.pos + (s.target - s.pos) * k);
+        if (Math.abs(s.target - s.pos) < 0.4) { applyPos(s.target); finishScroll(); return; }
+      } else {
+        return;
+      }
+      s.raf = requestAnimationFrame(scrollerFrame);
+    }
+
+    function scrollToToday(instant) {
+      const sc = document.getElementById('lens-timeline-scroll');
+      if (!sc) return;
+      stopScroller();
+      prepareScroller();
+      if (scroller.todayY === null) return;
+      if (instant === true) { applyPos(scroller.todayY); return; }
+      programmaticScroll = true;
+      scroller.mode = 'settle';
+      scroller.speed = INERTIA.travelSpeed;
+      scroller.target = scroller.todayY;
+      startLoop();
+    }
+
+    (function initScroller() {
+      const sc = document.getElementById('lens-timeline-scroll');
+      if (!sc) return;
+      let startX = 0, startY = 0, startPos = 0, lastY = 0, lastT = 0, lock = null, wasMoving = false, suppress = false;
+
+      sc.addEventListener('touchstart', (e) => {
+        const t = e.touches[0];
+        wasMoving = scroller.mode !== 'idle';
+        stopScroller();
+        prepareScroller();
+        programmaticScroll = false;
+        startX = t.clientX; startY = t.clientY; startPos = scroller.pos;
+        lastY = t.clientY; lastT = performance.now();
+        lock = null; suppress = false;
+      }, { passive: true });
+
+      sc.addEventListener('touchmove', (e) => {
+        const t = e.touches[0];
+        const dx = t.clientX - startX, dy = t.clientY - startY;
+        if (lock === null && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) lock = Math.abs(dy) >= Math.abs(dx) ? 'v' : 'h';
+        if (lock !== 'v') return;            // 가로 스와이프는 페이지 전환 쪽에서 처리
+        if (e.cancelable) e.preventDefault();
+        suppress = true;
+        const now = performance.now();
+        const dtt = Math.max(1, now - lastT) / 1000;
+        scroller.vel = scroller.vel * 0.7 + (-(t.clientY - lastY) / dtt) * 0.3;
+        lastY = t.clientY; lastT = now;
+        scroller.mode = 'drag';
+        applyPos(startPos - dy);
+      }, { passive: false });
+
+      const end = () => {
+        if (lock === 'v') {
+          if (performance.now() - lastT > 90) scroller.vel = 0; // 멈춘 채로 손을 뗐으면 관성 없음
+          scroller.vel = Math.max(-INERTIA.maxVelocity, Math.min(INERTIA.maxVelocity, scroller.vel));
+          scroller.mode = 'momentum';
+          startLoop();
+        } else if (wasMoving && lock === null) {
+          // 미끄러지는 중에 톡 눌러서 멈추면 가까운 항목에 자리 잡기
+          suppress = true;
+          scroller.mode = 'settle';
+          scroller.speed = INERTIA.settleSpeed;
+          scroller.target = pickSnap(scroller.pos);
+          startLoop();
+        }
+        setTimeout(() => { suppress = false; }, 80);
+      };
+      sc.addEventListener('touchend', end, { passive: true });
+      sc.addEventListener('touchcancel', end, { passive: true });
+
+      // 드래그 직후나 멈추려고 누른 터치가 항목 클릭(모달 열기)으로 처리되지 않게 막기
+      sc.addEventListener('click', (e) => { if (suppress) { e.stopPropagation(); e.preventDefault(); } }, true);
+
+      // PC 마우스 휠
+      sc.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        if (scroller.mode === 'idle' || scroller.mode === 'settle') prepareScroller();
+        programmaticScroll = false;
+        scroller.vel = Math.max(-INERTIA.maxVelocity, Math.min(INERTIA.maxVelocity, scroller.vel + e.deltaY * INERTIA.wheelBoost));
+        scroller.mode = 'momentum';
+        startLoop();
+      }, { passive: false });
+
+      window.addEventListener('resize', () => { if (scroller.mode === 'idle') updateLensPhysics(); });
+    })();
 
     /* ---------- sectors ---------- */
     function renderSectorGrid() {
