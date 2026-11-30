@@ -1,5 +1,5 @@
 // Service worker for ee (PWA). Bump CACHE when you change the app shell files.
-const CACHE = 'ee-v2';
+const CACHE = 'ee-v3';
 const SHELL = ['./', './index.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
