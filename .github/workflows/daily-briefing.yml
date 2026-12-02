@@ -1,0 +1,47 @@
+name: Daily Macro & Micro Briefing Sync
+
+on:
+  schedule:
+    - cron: '30 22 * * *'   # 22:30 UTC = 17:30 ET (winter) / 18:30 ET (summer), after the US close
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never let two runs overlap
+concurrency:
+  group: briefing-sync
+  cancel-in-progress: false
+
+jobs:
+  update-briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Google News RSS & AI Briefing Script
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python update_briefing.py
+
+      - name: Validate data.json
+        run: python validate_data.py
+
+      - name: Commit and push updated data.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: auto-sync daily briefing data"
+            git push
+          fi
