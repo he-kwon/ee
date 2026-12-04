@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ee — Macro × Micro Economics</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#EFEFED">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="ee">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&family=Noto+Sans+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'Noto Sans KR', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'] },
+          colors: { satin: { base: '#F2F1EC', dark: '#1C1B22', card: '#FAFAFA', border: '#E2E0D8', accent: '#3A3942', muted: '#73727A' } }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #CFCED7; font-family: 'Inter', 'Noto Sans KR', sans-serif; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    html, body { overscroll-behavior: none; }
+    @media (max-width: 639px) {
+      html, body { height: 100% !important; overflow: hidden !important; }
+      body { position: fixed !important; inset: 0 !important; min-height: 0 !important; padding: 0 !important; }
+    }
+    :root { --logo-nudge: 0px; } /* ee 로고 좌우 미세조정용: 1mm ≈ 4px */
+    .satin-steel-bg {
+      background-color: #EFEFED;
+      background-image:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.88) 0%, rgba(240, 240, 237, 0.65) 40%, rgba(225, 225, 220, 0.8) 100%),
+        radial-gradient(ellipse at 15% 0%, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0) 65%),
+        radial-gradient(ellipse at 85% 100%, rgba(0, 0, 0, 0.04) 0%, rgba(0, 0, 0, 0) 70%);
+      position: relative;
+    }
+    .satin-steel-bg::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='satinNoise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.95' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23satinNoise)' opacity='0.025'/%3E%3C/svg%3E");
+      pointer-events: none; z-index: 1;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .lens-scroll-container { touch-action: none; overscroll-behavior: contain; }
+    .lens-node { will-change: transform, opacity; transform-origin: 50% 50%; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+    /* TODAY anchor */
+    .today-plate { position: absolute; left: -8px; right: -8px; top: 0; bottom: 0; border-radius: 18px; background: rgba(255,255,255,0.55); border: 1px solid rgba(28,27,34,0.08); box-shadow: 0 6px 18px -8px rgba(28,27,34,0.25); z-index: -1; pointer-events: none; }
+    .today-ring { position: absolute; inset: -6px; border-radius: 9999px; border: 1px solid rgba(28,27,34,0.35); animation: ringPulse 2.4s ease-out infinite; pointer-events: none; }
+    @keyframes ringPulse { 0% { transform: scale(0.7); opacity: 0.8; } 100% { transform: scale(1.9); opacity: 0; } }
+    .anchor-hit .today-core { animation: coreHit 0.45s cubic-bezier(0.2, 1.6, 0.4, 1); }
+    .anchor-hit .today-plate { animation: plateHit 0.45s ease-out; }
+    @keyframes coreHit { 0% { transform: scale(1); } 45% { transform: scale(2.2); } 100% { transform: scale(1); } }
+    @keyframes plateHit { 0% { background: rgba(255,255,255,0.55); } 40% { background: rgba(255,255,255,0.95); } 100% { background: rgba(255,255,255,0.55); } }
+    @media (prefers-reduced-motion: reduce) { .today-ring { animation: none; } }
+    .squircle-card {
+      background: linear-gradient(155deg, #FFFFFF 0%, #FAFAFA 45%, #F2F1EC 100%);
+      box-shadow: 0 2px 6px -1px rgba(0, 0, 0, 0.04), 0 1px 2px 0 rgba(0, 0, 0, 0.02), inset 0 1px 0.5px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 1px 0 rgba(0, 0, 0, 0.03);
+      border: 1px solid rgba(28, 27, 34, 0.09); border-radius: 22px; transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .squircle-card:active { transform: scale(0.97); box-shadow: inset 0 1px 2px rgba(0,0,0,0.06); }
+    .page-transition { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-0 sm:p-4 overflow-x-hidden">
+  <div class="w-full max-w-[412px] h-full sm:h-[844px] satin-steel-bg text-satin-dark flex flex-col justify-between overflow-hidden sm:rounded-[44px] shadow-2xl border-0 sm:border border-stone-300 relative">
+    <header class="z-20 flex items-center justify-between px-6 pt-6 pb-3 bg-transparent">
+      <div class="text-[30px] leading-none font-serif italic tracking-tighter font-semibold select-none cursor-pointer" style="margin-left: var(--logo-nudge, 0px);" onclick="goToPage(0); scrollToToday();">ee</div>
+      <div id="header-right-action" class="flex items-center space-x-2">
+        <span id="macro-month-label" onclick="scrollToToday()" title="Scroll to TODAY" class="text-[10px] font-semibold tracking-widest text-satin-muted hover:text-satin-dark uppercase select-none cursor-pointer transition-colors"></span>
+        <button id="sector-plus-btn" onclick="openSectorModal()" class="hidden w-9 h-9 items-center justify-center rounded-full hover:bg-black/5 active:scale-95 transition-all text-xl font-light">+</button>
+      </div>
+    </header>
+
+    <main class="flex-1 relative overflow-hidden z-10">
+      <div id="slider" class="w-[200%] h-full flex page-transition">
+        <section class="w-[50%] h-full flex flex-col pt-1 pb-2 overflow-hidden relative">
+          <div class="absolute left-1/2 top-0 bottom-0 w-[1px] bg-satin-dark/20 -translate-x-1/2 pointer-events-none z-0"></div>
+          <button id="today-chip" onclick="scrollToToday()" class="hidden absolute left-1/2 -translate-x-1/2 z-20 px-2.5 py-1 rounded-full bg-satin-dark text-white text-[9px] font-bold tracking-widest shadow-lg active:scale-95 transition-transform"></button>
+          <div id="lens-timeline-scroll" class="lens-scroll-container w-full h-full overflow-y-hidden no-scrollbar relative px-6 z-10">
+            <div class="h-[38vh] w-full shrink-0"></div>
+            <div id="macro-nodes" class="space-y-7 relative z-10"></div>
+            <div class="h-[38vh] w-full shrink-0"></div>
+          </div>
+        </section>
+
+        <section class="w-[50%] h-full flex flex-col px-6 pt-1 pb-6 overflow-y-auto overscroll-contain no-scrollbar">
+          <div class="text-[11px] tracking-wider text-satin-muted uppercase mb-4 text-center font-medium">Micro Sector Overview</div>
+          <div id="sector-grid" class="grid grid-cols-2 gap-3.5 my-auto"></div>
+        </section>
+      </div>
+
+    </main>
+
+    <footer class="z-20 flex justify-center items-center py-4 space-x-3 bg-transparent" style="padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));">
+      <button id="dot-0" onclick="goToPage(0)" class="w-2 h-2 rounded-full bg-satin-dark transition-all duration-300 opacity-100"></button>
+      <button id="dot-1" onclick="goToPage(1)" class="w-2 h-2 rounded-full bg-satin-dark transition-all duration-300 opacity-30"></button>
+    </footer>
+
+      <div id="sector-detail-page" class="absolute inset-0 bg-[#F4F3EF] satin-steel-bg z-[45] flex flex-col translate-x-full page-transition px-6 pt-6 pb-8 overflow-y-auto overscroll-contain no-scrollbar" style="padding-top: max(1.5rem, env(safe-area-inset-top, 0px)); padding-bottom: max(2rem, env(safe-area-inset-bottom, 0px));">
+        <div class="flex items-center justify-between pb-5 border-b border-satin-dark/10">
+          <div>
+            <h2 id="detail-title" class="text-xl font-semibold tracking-tight text-satin-dark">AI & Chips</h2>
+            <div id="detail-updated" class="text-[10px] text-satin-muted tracking-wider uppercase font-medium mt-0.5"></div>
+          </div>
+          <button onclick="closeSectorDetail()" class="w-9 h-9 flex items-center justify-center rounded-full hover:bg-black/5 active:scale-95 transition-all text-xl font-light">×</button>
+        </div>
+        <div class="mt-5">
+          <div class="text-[11px] font-semibold text-satin-muted tracking-wider uppercase mb-2.5">Latest Headlines</div>
+          <div id="detail-news-list" class="divide-y divide-satin-dark/15 border-t border-b border-satin-dark/15"></div>
+        </div>
+        <div class="mb-14"></div>
+        <div>
+          <div class="bg-gradient-to-br from-[#F2F7FD] via-[#EBF3FC] to-[#E3EFFD] rounded-3xl p-5 border border-[#388BFD]/25 shadow-[0_4px_20px_-4px_rgba(56,139,253,0.12),inset_0_1px_1px_0_rgba(255,255,255,0.95)] relative overflow-hidden">
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-blue-400/10 rounded-full blur-xl pointer-events-none"></div>
+            <div class="flex items-center space-x-1.5 mb-2.5">
+              <span class="text-blue-600 text-[13px] leading-none">✦</span>
+              <span class="text-[11px] font-bold text-blue-600 tracking-wider uppercase">AI BRIEFING</span>
+            </div>
+            <p id="detail-thesis" class="text-xs text-satin-dark/90 leading-relaxed font-normal relative z-10"></p>
+            <p class="text-[10px] text-satin-muted mt-3 relative z-10">AI-generated summary. Not investment advice.</p>
+          </div>
+        </div>
+      </div>
+
+    <div id="macro-modal" class="fixed inset-0 z-40 bg-black/20 backdrop-blur-[2px] opacity-0 pointer-events-none transition-opacity duration-300 flex items-end justify-center sm:absolute">
+      <div id="macro-sheet" class="w-full bg-[#FAFAFA] rounded-t-[32px] p-6 border-t border-satin-dark/10 shadow-2xl translate-y-full transition-transform duration-300 ease-out">
+        <div class="flex justify-between items-center mb-4">
+          <div id="modal-date" class="text-xs font-medium text-satin-muted tracking-wider uppercase"></div>
+          <button onclick="closeMacroModal()" class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-black/5 text-lg font-light">×</button>
+        </div>
+        <h3 id="modal-title" class="text-lg font-semibold text-satin-dark mb-4"></h3>
+        <div class="space-y-3.5 border-t border-satin-dark/10 pt-4">
+          <div><span class="text-[11px] font-semibold text-satin-muted tracking-wider uppercase">1. Macro Catalyst</span><p id="modal-cause" class="text-xs text-satin-dark/80 mt-0.5 leading-relaxed"></p></div>
+          <div><span class="text-[11px] font-semibold text-satin-muted tracking-wider uppercase">2. Rates & Liquidity Shock</span><p id="modal-impact" class="text-xs text-satin-dark/80 mt-0.5 leading-relaxed"></p></div>
+          <div><span class="text-[11px] font-semibold text-satin-muted tracking-wider uppercase">3. Micro Sector Transmission</span><p id="modal-transmission" class="text-xs text-satin-dark/80 mt-0.5 leading-relaxed"></p></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="sector-modal" class="fixed inset-0 z-40 bg-black/20 backdrop-blur-[2px] opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-6 sm:absolute">
+      <div id="sector-modal-card" class="w-full max-w-[340px] bg-[#FAFAFA] rounded-3xl p-6 border border-satin-dark/10 shadow-2xl scale-95 transition-transform duration-200">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-sm font-semibold text-satin-dark tracking-tight">Manage Sectors</h3>
+          <button onclick="closeSectorModal()" class="w-8 h-8 flex items-center justify-center rounded-full hover:bg-black/5 text-lg font-light">×</button>
+        </div>
+        <div id="sector-toggle-list" class="space-y-2 max-h-[300px] overflow-y-auto no-scrollbar py-1"></div>
+      </div>
+    </div>
+
+    <div id="news-modal" class="fixed inset-0 z-50 bg-black/30 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 flex items-center justify-center p-6 sm:absolute">
+      <div class="w-full max-w-[340px] bg-white rounded-3xl p-6 border border-satin-dark/10 shadow-2xl">
+        <div class="flex justify-between items-start mb-3">
+          <span id="news-modal-source" class="text-[10px] uppercase tracking-wider font-semibold text-satin-muted">Global Editorial</span>
+          <button onclick="closeNewsModal()" class="w-7 h-7 flex items-center justify-center rounded-full hover:bg-black/5 text-lg font-light">×</button>
+        </div>
+        <h4 id="news-modal-title" class="text-sm font-semibold text-satin-dark mb-3 leading-snug"></h4>
+        <p class="text-xs text-satin-dark/70 leading-relaxed mb-4">Auto-synced via GitHub Actions & Google News RSS pipeline. Tap below to read the original source article.</p>
+        <div class="flex space-x-2">
+          <button onclick="closeNewsModal()" class="flex-1 py-2.5 bg-satin-dark/10 text-satin-dark rounded-xl text-xs font-medium hover:bg-satin-dark/15 transition-colors">Close</button>
+          <a id="news-modal-link" href="#" target="_blank" rel="noopener noreferrer" onclick="closeNewsModal()" class="flex-1 py-2.5 bg-satin-dark text-white rounded-xl text-xs font-medium hover:bg-black transition-colors text-center">Read Source ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =====================================================================
+       DATA FORMAT NOTE (for whoever edits data.json):
+       - macroEvents[].date : "YYYY-MM-DD" (preferred) or "NOV 24"
+       - macroEvents[].status is IGNORED. past / today / upcoming is computed
+         from the device's current date every time the app opens, when the
+         app returns to the foreground, and when midnight passes.
+       - monthLabel is IGNORED. It is computed from today's date.
+       ===================================================================== */
+
+    const MONTHS = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+    const DAY_MS = 86400000;
+
+    let currentPage = 0;
+    let lastUpdatedLabel = '';
+    let renderedDayKey = '';
+
+    // Baseline data (status is recomputed at runtime; the values here are placeholders)
+    let rawEvents = [
+      {"date": "2026-11-18", "headline": "FOMC Minutes (Oct 27–28)", "delta": "2:00 PM ET", "cause": "Detailed record of the Committee's October debate on inflation, jobs and the path of policy.", "impact": "Markets parse the tone for hints on the next rate move, which shifts Treasury yields and rate-cut pricing.", "transmission": "Hawkish or dovish wording reprices duration-sensitive sectors such as biotech and long-cycle tech."},
+      {"date": "2026-11-25", "headline": "PCE & GDP Q3 (2nd est.)", "delta": "8:30 AM ET", "cause": "Personal Income and Outlays carries the PCE price index, the Fed's preferred inflation gauge, alongside the second look at third-quarter GDP.", "impact": "Inflation and growth revisions feed straight into rate expectations and the dollar.", "transmission": "Firm growth with sticky inflation keeps real rates high for capital-intensive grids and utilities."},
+      {"date": "2026-12-01", "headline": "ISM Manufacturing PMI", "delta": "10:00 AM ET", "cause": "Survey of purchasing managers. A reading above 50 signals expansion, and new orders are watched as a leading signal.", "impact": "Strong readings lift cyclical yields and industrial commodity prices; weak readings do the opposite.", "transmission": "A key read-through for power equipment, copper demand and defense supply chains."},
+      {"date": "2026-12-04", "headline": "Nonfarm Payrolls (Nov)", "delta": "8:30 AM ET", "cause": "Monthly jobs report. Payroll growth, the unemployment rate and wages show how fast the labor market is cooling.", "impact": "A large surprise moves 2-year yields and December rate-cut odds within minutes.", "transmission": "Shapes consumer credit expectations and the equity risk premium into year-end."},
+      {"date": "2026-12-09", "headline": "FOMC Rate Decision", "delta": "2:00 PM ET · Dot Plot", "cause": "The Committee announces its rate decision and publishes updated projections (the dot plot) for rates, growth and inflation.", "impact": "The dots reset expectations for the 2027 policy path, moving Treasury yields, the dollar and rate-cut pricing.", "transmission": "Sets the cost-of-capital baseline for 2027 AI capex, biotech funding and grid budgets."},
+      {"date": "2026-12-10", "headline": "US CPI (Nov)", "delta": "8:30 AM ET", "cause": "November consumer prices show whether shelter and services inflation are still easing.", "impact": "A hotter or softer core print shifts 2-year yields and rate-cut expectations right after the release.", "transmission": "Rate-sensitive sectors such as biotech and utilities react first, because their valuations lean on discount rates."},
+      {"date": "2026-12-16", "headline": "US Retail Sales (Nov)", "delta": "8:30 AM ET", "cause": "First look at holiday-season consumer spending, a key gauge of demand strength.", "impact": "Strong sales support growth expectations and lift yields; weak sales raise the odds of slower growth.", "transmission": "Feeds into consumer-facing sectors and the capex plans of companies that depend on demand."},
+      {"date": "2026-12-17", "headline": "ECB Rate Decision", "delta": "Day 2 · Press Conf.", "cause": "The European Central Bank announces its policy decision at the end of its two-day December meeting.", "impact": "Diverging ECB and Fed paths move EUR/USD and cross-border capital flows into US credit.", "transmission": "Dollar moves change the translated earnings of US companies with large European sales."},
+      {"date": "2026-12-23", "headline": "PCE & GDP Q3 (3rd est.)", "delta": "8:30 AM ET", "cause": "November Personal Income and Outlays, with the PCE price index, lands alongside the third estimate of third-quarter GDP.", "impact": "The last inflation reading before year-end feeds January rate expectations, and GDP revisions can shift growth views.", "transmission": "Rate-sensitive sectors tend to react to the inflation reading."},
+      {"date": "2026-12-30", "headline": "FOMC Minutes (Dec 8–9)", "delta": "2:00 PM ET", "cause": "Record of the December discussion, including how members viewed the new projections.", "impact": "Can shift late-year yields if the tone differs from the post-meeting press conference.", "transmission": "Thin year-end liquidity can amplify moves in duration-sensitive sectors."},
+      {"date": "2027-01-08", "headline": "Nonfarm Payrolls (Dec)", "delta": "8:30 AM ET", "cause": "December jobs data opens the year and shows whether hiring is cooling or stabilizing.", "impact": "Anchors January FOMC expectations and the direction of 2-year yields.", "transmission": "Sets the tone for rate-sensitive sectors at the start of the year."},
+      {"date": "2027-01-13", "headline": "US CPI (Dec)", "delta": "8:30 AM ET", "cause": "The final inflation print of 2026, closely watched ahead of the January FOMC.", "impact": "A surprise can move rate-cut pricing and long-end yields.", "transmission": "Directly affects discount-rate-sensitive valuations in biotech and utilities."},
+      {"date": "2027-01-15", "headline": "US Retail Sales (Dec)", "delta": "8:30 AM ET", "cause": "The full holiday-season spending picture for December.", "impact": "Confirms or challenges the soft-landing growth narrative, and yields react accordingly.", "transmission": "A read-through for consumer-facing sectors' early-2027 guidance."},
+      {"date": "2027-01-27", "headline": "FOMC Rate Decision", "delta": "2:00 PM ET", "cause": "The first policy decision of 2027, and the first meeting after the December projections.", "impact": "Sets the tone for first-quarter rate expectations across Treasuries, FX and equities.", "transmission": "The cost-of-capital baseline for AI, biotech and grid spending early in the year."}
+    ];
+
+    let macroEvents = [];
+
+    const sectorIcons = {
+      'ai-chips': `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M9 4v3m6-3v3M9 17v3m6-3v3M4 9h3m-3 6h3m10-6h3m-3 6h3"/></svg>`,
+      'rates-bonds': `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>`,
+      'power-grid': `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg>`,
+      'biotech': `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M7 4c0 4 10 4 10 8s-10 4-10 8M17 4c0 4-10 4-10 8s10 4 10 8"/><path d="M8.5 7h7M8.5 17h7"/></svg>`,
+      'quantum': `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(35 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(-35 12 12)"/></svg>`,
+      'defense': `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/></svg>`
+    };
+
+    let sectors = [
+      { id: 'ai-chips', title: 'AI & Chips', active: true, isFresh: true, icon: sectorIcons['ai-chips'], news: [{ title: 'Advanced packaging and HBM4 yield bottlenecks tighten Q1 supply', url: 'https://news.google.com', source: 'Reuters' }], thesis: 'Compute bottlenecks are migrating from raw silicon die supply toward optical interconnects and thermal packaging.' },
+      { id: 'rates-bonds', title: 'Rates & Bonds', active: true, isFresh: true, icon: sectorIcons['rates-bonds'], news: [{ title: 'Treasury term premium widens as Q1 refunding calendar approaches', url: 'https://news.google.com', source: 'Bloomberg' }], thesis: 'Long-end yields are increasingly driven by fiscal issuance and term premia rather than near-term inflation prints.' },
+      { id: 'power-grid', title: 'Power & Grid', active: true, isFresh: true, icon: sectorIcons['power-grid'], news: [{ title: 'Utility interconnection queues delay 2027 data center energization', url: 'https://news.google.com', source: 'Bloomberg' }], thesis: 'Physical electricity delivery has overtaken GPU allocation as the binding constraint on AI scaling.' },
+      { id: 'biotech', title: 'Biotech', active: true, isFresh: false, icon: sectorIcons['biotech'], news: [{ title: 'Large-cap pharma M&A targets late-stage oncology and ADC pipelines', url: 'https://news.google.com', source: 'STAT' }], thesis: 'Upcoming 2027–2029 patent cliffs are forcing major pharmaceutical players to deploy cash into de-risked Phase 3 assets.' },
+      { id: 'quantum', title: 'Quantum', active: true, isFresh: false, icon: sectorIcons['quantum'], news: [{ title: 'Logical qubit error-correction milestone lowers physical overhead', url: 'https://news.google.com', source: 'Nature' }], thesis: 'Commercial fault-tolerant compute remains multi-year, but near-term revenue is materializing in post-quantum security.' },
+      { id: 'defense', title: 'Defense', active: true, isFresh: false, icon: sectorIcons['defense'], news: [{ title: 'NATO allies lock in multi-year autonomous drone and air-defense orders', url: 'https://news.google.com', source: 'Reuters' }], thesis: 'Global rearmament has shifted from emergency munition replenishment toward autonomous systems and space-based ISR.' }
+    ];
+
+    /* ---------- helpers ---------- */
+    function esc(v) {
+      return String(v == null ? '' : v)
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+    function safeUrl(u) {
+      return (typeof u === 'string' && /^https?:\/\//i.test(u)) ? u : 'https://news.google.com';
+    }
+    function pad2(n) { return String(n).padStart(2, '0'); }
+    // "Today" is always the current date in US Eastern Time (daylight saving handled automatically),
+    // so releases and the TODAY marker line up with US market dates no matter where the phone is.
+    function startOfToday() {
+      try {
+        const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+        const get = (t) => +parts.find((x) => x.type === t).value;
+        return new Date(get('year'), get('month') - 1, get('day'));
+      } catch (e) {
+        const n = new Date();
+        return new Date(n.getFullYear(), n.getMonth(), n.getDate());
+      }
+    }
+    function dayKey(d) { return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`; }
+
+    // Accepts "YYYY-MM-DD" or "NOV 24" (year inferred as the one closest to today)
+    function parseEventDate(str) {
+      if (!str) return null;
+      const s = String(str).trim();
+      let m = s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+      if (m) return new Date(+m[1], +m[2] - 1, +m[3]);
+      m = s.match(/^([A-Za-z]{3})[A-Za-z]*\.?\s+(\d{1,2})/);
+      if (!m) return null;
+      const mi = MONTHS.indexOf(m[1].toUpperCase());
+      if (mi < 0) return null;
+      const today = startOfToday();
+      let best = null, bestDiff = Infinity;
+      [today.getFullYear() - 1, today.getFullYear(), today.getFullYear() + 1].forEach(y => {
+        const d = new Date(y, mi, +m[2]);
+        const diff = Math.abs(d - today);
+        if (diff < bestDiff) { best = d; bestDiff = diff; }
+      });
+      return best;
+    }
+    function formatDateLabel(d) { return `${MONTHS[d.getMonth()]} ${pad2(d.getDate())}`; }
+
+    /* ---------- build timeline with live status ---------- */
+    function buildMacroEvents() {
+      const today = startOfToday();
+      const todayTime = today.getTime();
+
+      let list = rawEvents.map(e => {
+        const d = parseEventDate(e.date);
+        let status = e.status || 'upcoming';
+        if (d) {
+          const t = d.getTime();
+          status = t < todayTime ? 'past' : (t === todayTime ? 'today' : 'upcoming');
+        }
+        return { ...e, _time: d ? d.getTime() : 0, date: d ? formatDateLabel(d) : (e.date || ''), status };
+      });
+
+      // No event on today's date -> insert a TODAY marker so the timeline always shows "now"
+      if (!list.some(e => e.status === 'today')) {
+        list.push({
+          marker: true, status: 'today', _time: todayTime,
+          date: formatDateLabel(today), headline: 'Today', delta: 'No scheduled release',
+          cause: '', impact: '', transmission: ''
+        });
+      }
+
+      // Newest/upcoming at top, oldest at bottom (same visual direction as before)
+      list.sort((a, b) => b._time - a._time);
+      macroEvents = list.map((e, i) => ({ ...e, id: `node-${i}` }));
+
+      renderedDayKey = dayKey(today);
+      document.getElementById('macro-month-label').innerText = `${MONTHS[today.getMonth()]} ${today.getFullYear()} · ET`;
+      if (!lastUpdatedLabel) lastUpdatedLabel = `Updated ${formatDateLabel(today)} · ET`;
+    }
+
+    // The release calendar lives in macro_events.json (edit that file, not data.json).
+    async function loadMacroEvents() {
+      try {
+        const res = await fetch(`./macro_events.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const m = await res.json();
+        if (Array.isArray(m.macroEvents) && m.macroEvents.length > 0) rawEvents = m.macroEvents;
+      } catch (err) {
+        console.info('Using built-in release calendar.');
+      }
+    }
+
+    async function loadLiveBriefingData() {
+      try {
+        const response = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!response.ok) return;
+        const liveData = await response.json();
+        if (liveData.updatedAt) lastUpdatedLabel = `Updated ${liveData.updatedAt}`;
+        if (Array.isArray(liveData.macroEvents) && liveData.macroEvents.length > 0) rawEvents = liveData.macroEvents;
+        if (Array.isArray(liveData.sectors) && liveData.sectors.length > 0) {
+          sectors = liveData.sectors.map(s => ({
+            ...s,
+            news: Array.isArray(s.news) ? s.news : [],
+            active: s.active !== undefined ? s.active : true,
+            icon: sectorIcons[s.id] || sectorIcons['ai-chips']
+          }));
+        }
+      } catch (err) {
+        console.info('Running with baseline dataset.');
+      }
+    }
+
+    /* ---------- timeline render ---------- */
+    function renderMacroTimeline() {
+      lastCenteredId = null;
+      const container = document.getElementById('macro-nodes');
+      container.innerHTML = '';
+      macroEvents.forEach((item, index) => {
+        const isLeft = index % 2 === 0;
+        const isPast = item.status === 'past';
+        const isToday = item.status === 'today';
+        const clickAttr = item.marker ? '' : `onclick="openMacroModal(${index})"`;
+        const nodeHTML = isToday
+          ? `<div class="absolute left-1/2 -translate-x-1/2 w-[18px] h-[18px] rounded-full flex items-center justify-center bg-[#EFEFED] z-10 border-2 border-satin-dark shadow-sm"><span class="today-ring"></span><div class="today-core w-2 h-2 rounded-full bg-satin-dark"></div></div>`
+          : isPast
+          ? `<div class="absolute left-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-satin-muted/80 z-10 ring-4 ring-[#EFEFED]"></div>`
+          : `<div class="absolute left-1/2 -translate-x-1/2 w-3.5 h-3.5 rounded-full flex items-center justify-center bg-[#EFEFED] z-10 border-[1.5px] border-satin-dark/80"></div>`;
+        const todayTagHTML = isToday ? `<span class="inline-block px-1.5 py-[1px] bg-satin-dark text-[8px] font-bold text-white rounded tracking-widest uppercase ml-1 align-middle">TODAY</span>` : '';
+        const textColorClass = isToday ? 'text-satin-dark font-bold' : isPast ? 'text-satin-dark/70 font-normal' : 'text-satin-dark font-semibold';
+        const cursorClass = item.marker ? '' : 'cursor-pointer group';
+        const block = (side) => `
+              <span class="text-[9.5px] font-semibold tracking-wider ${isPast ? 'text-satin-muted/70' : 'text-satin-muted'} uppercase block">${esc(item.date)} ${side ? todayTagHTML : ''}</span>
+              <h4 class="text-xs ${textColorClass} leading-snug ${item.marker ? '' : 'group-hover:underline'}">${esc(item.headline)}</h4>
+              <span class="text-[10px] ${isPast ? 'text-satin-dark/60' : 'text-satin-dark/85'} font-medium block mt-0.5">${esc(item.delta)}</span>`;
+        container.insertAdjacentHTML('beforeend', `
+          <div id="${item.id}" data-today="${isToday ? 1 : 0}" class="lens-node relative flex items-center justify-between w-full ${cursorClass} ${isToday ? 'py-5' : 'py-1.5'}" ${clickAttr}>
+            ${isToday ? '<div class="today-plate"></div>' : ''}
+            <div class="w-[44%] text-right pr-3 ${isLeft ? 'block' : 'invisible'}">${block(isLeft)}</div>
+            ${nodeHTML}
+            <div class="w-[44%] text-left pl-3 ${!isLeft ? 'block' : 'invisible'}">${block(!isLeft)}</div>
+          </div>
+        `);
+      });
+      setTimeout(updateLensPhysics, 50);
+    }
+
+    /* ---------- lens physics (Apple Watch style wheel) ----------
+       숫자만 바꿔서 곡률/집중도를 조절할 수 있어요.
+       perspective  : 작을수록 원근이 강해져 곡면이 더 휘어 보임
+       maxRotate    : 화면 끝 항목이 눕는 각도
+       minScale     : 화면 끝 항목의 크기 (1 = 그대로)
+       minOpacity   : 화면 끝 항목의 투명도
+       pull / push  : 끝 항목을 중앙으로 당기는 정도(px) / 뒤로 미는 정도(px)  */
+    const LENS = { perspective: 520, maxRotate: 58, minScale: 0.6, minOpacity: 0.16, pull: 28, push: 70 };
+
+    let lensAnimationScheduled = false;
+    let lastCenteredId = null;
+    let programmaticScroll = false;
+    let programmaticTimer = null;
+
+    // Haptics: Android는 vibrate API, iOS는 비공식 방법(switch 체크박스)이라 기기/버전에 따라 안 될 수 있어요.
+    const haptic = (() => {
+      let input = null, label = null;
+      function ensure() {
+        if (input) return;
+        input = document.createElement('input');
+        input.type = 'checkbox'; input.setAttribute('switch', ''); input.id = 'ee-haptic';
+        input.style.cssText = 'position:fixed;opacity:0;pointer-events:none;width:0;height:0;';
+        label = document.createElement('label');
+        label.htmlFor = 'ee-haptic';
+        label.style.cssText = 'position:fixed;opacity:0;pointer-events:none;width:0;height:0;';
+        document.body.append(input, label);
+      }
+      return function (kind) {
+        try {
+          if (navigator.vibrate) { navigator.vibrate(kind === 'strong' ? [16, 40, 16] : 6); return; }
+          ensure();
+          label.click();
+          if (kind === 'strong') setTimeout(() => label.click(), 70);
+        } catch (e) { /* ignore */ }
+      };
+    })();
+
+    function hitAnchor() {
+      const n = document.querySelector('.lens-node[data-today="1"]');
+      if (!n) return;
+      n.classList.remove('anchor-hit');
+      void n.offsetWidth;
+      n.classList.add('anchor-hit');
+      setTimeout(() => n.classList.remove('anchor-hit'), 480);
+    }
+
+    function updateLensPhysics() {
+      if (lensAnimationScheduled) return;
+      lensAnimationScheduled = true;
+      requestAnimationFrame(() => { lensAnimationScheduled = false; computeLens(); });
+    }
+
+    function computeLens() {
+      const sc = document.getElementById('lens-timeline-scroll');
+      const wrap = document.getElementById('macro-nodes');
+      if (!sc || !wrap) return;
+
+      // 변형(transform)이 걸리기 전의 "레이아웃 위치"로 계산해서 프레임마다 흔들리지 않게 함
+      const half = sc.clientHeight / 2;
+      const st = scroller.mode !== 'idle' ? scroller.pos : sc.scrollTop;
+      const viewCenter = st + half;
+      const base = wrap.offsetTop;
+
+      let closest = null, closestAbs = Infinity, todayRaw = null;
+
+      sc.querySelectorAll('.lens-node').forEach((node) => {
+        const nodeCenter = base + node.offsetTop + node.offsetHeight / 2;
+        const raw = (nodeCenter - viewCenter) / half;
+        const d = Math.max(-1, Math.min(1, raw));
+        const absD = Math.abs(d);
+        const sign = d < 0 ? -1 : 1;
+        const ease = Math.cos(absD * Math.PI / 2); // 중앙 1 → 끝 0
+
+        const rotX = -sign * Math.pow(absD, 1.1) * LENS.maxRotate;
+        const scale = LENS.minScale + (1 - LENS.minScale) * ease; // 최대 1.0 (확대하지 않아 글자가 선명함)
+        const ty = -sign * absD * absD * LENS.pull;
+        const tz = -(1 - ease) * LENS.push;
+
+        node.style.transform = `perspective(${LENS.perspective}px) translate3d(0, ${ty.toFixed(1)}px, ${tz.toFixed(1)}px) rotateX(${rotX.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+        node.style.opacity = (LENS.minOpacity + (1 - LENS.minOpacity) * Math.pow(ease, 1.4)).toFixed(3);
+
+        if (Math.abs(raw) < closestAbs) { closestAbs = Math.abs(raw); closest = node; }
+        if (node.dataset.today === '1') todayRaw = raw;
+      });
+
+      // 중앙에 오는 항목이 바뀔 때마다 "틱", TODAY를 지날 때는 더 강한 "탁"
+      if (closest) {
+        if (lastCenteredId === null) {
+          lastCenteredId = closest.id;
+        } else if (closest.id !== lastCenteredId) {
+          lastCenteredId = closest.id;
+          if (!programmaticScroll) {
+            if (closest.dataset.today === '1') { haptic('strong'); hitAnchor(); }
+            else haptic('light');
+          }
+        }
+      }
+
+      // TODAY가 화면 밖이면 가장자리에 "↑ TODAY / ↓ TODAY" 닻 버튼 표시
+      const chip = document.getElementById('today-chip');
+      if (chip) {
+        if (todayRaw !== null && Math.abs(todayRaw) > 0.9) {
+          const up = todayRaw < 0;
+          chip.textContent = up ? '↑ TODAY' : '↓ TODAY';
+          chip.classList.toggle('top-2', up);
+          chip.classList.toggle('bottom-2', !up);
+          chip.classList.remove('hidden');
+        } else {
+          chip.classList.add('hidden');
+        }
+      }
+    }
+
+    /* ---------- scroll engine: 관성(inertia) + TODAY 닻 ----------
+       브라우저 기본 스크롤 대신 직접 물리 계산을 해요. 숫자만 바꿔서 손맛을 조절하세요.
+       decay       : 기본 마찰 (클수록 빨리 멈춤, 작을수록 오래 미끄러짐)
+       todayDrag   : TODAY 근처에서 추가되는 마찰 → 클수록 TODAY에서 확 느려짐
+       todayRange  : TODAY가 영향을 주는 범위(px)
+       todayPull   : TODAY가 끌어당기는 힘
+       settleSpeed : 멈출 때 항목 중앙에 자리 잡는 속도
+       travelSpeed : 버튼으로 TODAY로 이동할 때 속도 (작을수록 천천히)
+       stopSpeed   : 이 속도(px/s) 아래로 내려가면 자리 잡기 시작
+       wheelBoost  : 마우스 휠 감도(PC용) */
+    const INERTIA = { decay: 3.6, todayDrag: 16, todayRange: 80, todayPull: 40, settleSpeed: 12, travelSpeed: 5, stopSpeed: 45, maxVelocity: 3200, wheelBoost: 6 };
+
+    const scroller = { mode: 'idle', pos: 0, vel: 0, target: 0, speed: 12, raf: 0, last: 0, max: 0, snaps: [], todayY: null };
+
+    function prepareScroller() {
+      const sc = document.getElementById('lens-timeline-scroll');
+      const wrap = document.getElementById('macro-nodes');
+      scroller.max = Math.max(0, sc.scrollHeight - sc.clientHeight);
+      scroller.pos = sc.scrollTop;
+      scroller.snaps = [];
+      scroller.todayY = null;
+      sc.querySelectorAll('.lens-node').forEach((n) => {
+        const y = Math.min(scroller.max, Math.max(0, wrap.offsetTop + n.offsetTop + n.offsetHeight / 2 - sc.clientHeight / 2));
+        scroller.snaps.push(y);
+        if (n.dataset.today === '1') scroller.todayY = y;
+      });
+    }
+
+    function applyPos(y) {
+      const sc = document.getElementById('lens-timeline-scroll');
+      scroller.pos = Math.min(scroller.max, Math.max(0, y));
+      sc.scrollTop = scroller.pos;
+      computeLens();
+    }
+
+    function pickSnap(pos) {
+      if (scroller.todayY !== null && Math.abs(scroller.todayY - pos) < INERTIA.todayRange * 0.9) return scroller.todayY;
+      let best = scroller.snaps.length ? scroller.snaps[0] : pos, bd = Infinity;
+      scroller.snaps.forEach((y) => { const d = Math.abs(y - pos); if (d < bd) { bd = d; best = y; } });
+      return best;
+    }
+
+    function startLoop() {
+      if (!scroller.raf) {
+        scroller.last = performance.now();
+        scroller.raf = requestAnimationFrame(scrollerFrame);
+      }
+    }
+
+    function stopScroller() {
+      cancelAnimationFrame(scroller.raf);
+      scroller.raf = 0;
+      scroller.mode = 'idle';
+      scroller.vel = 0;
+    }
+
+    function finishScroll() {
+      scroller.mode = 'idle';
+      scroller.vel = 0;
+      if (programmaticScroll) { programmaticScroll = false; hitAnchor(); }
+    }
+
+    function scrollerFrame(t) {
+      const s = scroller;
+      s.raf = 0;
+      const dt = Math.min(0.04, Math.max(0.001, (t - s.last) / 1000));
+      s.last = t;
+
+      if (s.mode === 'momentum') {
+        let drag = INERTIA.decay;
+        if (s.todayY !== null) {
+          const d = s.todayY - s.pos;
+          const g = Math.exp(-Math.pow(d / INERTIA.todayRange, 2)); // TODAY 근처일수록 1
+          drag += INERTIA.todayDrag * g;               // TODAY 근처에서 더 큰 마찰
+          s.vel += INERTIA.todayPull * d * g * dt;     // TODAY 쪽으로 살짝 끌어당김
+        }
+        s.vel *= Math.exp(-drag * dt);
+        applyPos(s.pos + s.vel * dt);
+        if (s.pos <= 0 || s.pos >= s.max) s.vel = 0;
+        if (Math.abs(s.vel) < INERTIA.stopSpeed) {
+          s.mode = 'settle';
+          s.speed = INERTIA.settleSpeed;
+          s.target = pickSnap(s.pos);
+        }
+      } else if (s.mode === 'settle') {
+        const k = 1 - Math.exp(-s.speed * dt);
+        applyPos(s.pos + (s.target - s.pos) * k);
+        if (Math.abs(s.target - s.pos) < 0.4) { applyPos(s.target); finishScroll(); return; }
+      } else {
+        return;
+      }
+      s.raf = requestAnimationFrame(scrollerFrame);
+    }
+
+    function scrollToToday(instant) {
+      const sc = document.getElementById('lens-timeline-scroll');
+      if (!sc) return;
+      stopScroller();
+      prepareScroller();
+      if (scroller.todayY === null) return;
+      if (instant === true) { applyPos(scroller.todayY); return; }
+      programmaticScroll = true;
+      scroller.mode = 'settle';
+      scroller.speed = INERTIA.travelSpeed;
+      scroller.target = scroller.todayY;
+      startLoop();
+    }
+
+    (function initScroller() {
+      const sc = document.getElementById('lens-timeline-scroll');
+      if (!sc) return;
+      let startX = 0, startY = 0, startPos = 0, lastY = 0, lastT = 0, lock = null, wasMoving = false, suppress = false;
+
+      sc.addEventListener('touchstart', (e) => {
+        const t = e.touches[0];
+        wasMoving = scroller.mode !== 'idle';
+        stopScroller();
+        prepareScroller();
+        programmaticScroll = false;
+        startX = t.clientX; startY = t.clientY; startPos = scroller.pos;
+        lastY = t.clientY; lastT = performance.now();
+        lock = null; suppress = false;
+      }, { passive: true });
+
+      sc.addEventListener('touchmove', (e) => {
+        const t = e.touches[0];
+        const dx = t.clientX - startX, dy = t.clientY - startY;
+        if (lock === null && (Math.abs(dx) > 6 || Math.abs(dy) > 6)) lock = Math.abs(dy) >= Math.abs(dx) ? 'v' : 'h';
+        if (lock !== 'v') return;            // 가로 스와이프는 페이지 전환 쪽에서 처리
+        if (e.cancelable) e.preventDefault();
+        suppress = true;
+        const now = performance.now();
+        const dtt = Math.max(1, now - lastT) / 1000;
+        scroller.vel = scroller.vel * 0.7 + (-(t.clientY - lastY) / dtt) * 0.3;
+        lastY = t.clientY; lastT = now;
+        scroller.mode = 'drag';
+        applyPos(startPos - dy);
+      }, { passive: false });
+
+      const end = () => {
+        if (lock === 'v') {
+          if (performance.now() - lastT > 90) scroller.vel = 0; // 멈춘 채로 손을 뗐으면 관성 없음
+          scroller.vel = Math.max(-INERTIA.maxVelocity, Math.min(INERTIA.maxVelocity, scroller.vel));
+          scroller.mode = 'momentum';
+          startLoop();
+        } else if (wasMoving && lock === null) {
+          // 미끄러지는 중에 톡 눌러서 멈추면 가까운 항목에 자리 잡기
+          suppress = true;
+          scroller.mode = 'settle';
+          scroller.speed = INERTIA.settleSpeed;
+          scroller.target = pickSnap(scroller.pos);
+          startLoop();
+        }
+        setTimeout(() => { suppress = false; }, 80);
+      };
+      sc.addEventListener('touchend', end, { passive: true });
+      sc.addEventListener('touchcancel', end, { passive: true });
+
+      // 드래그 직후나 멈추려고 누른 터치가 항목 클릭(모달 열기)으로 처리되지 않게 막기
+      sc.addEventListener('click', (e) => { if (suppress) { e.stopPropagation(); e.preventDefault(); } }, true);
+
+      // PC 마우스 휠
+      sc.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        if (scroller.mode === 'idle' || scroller.mode === 'settle') prepareScroller();
+        programmaticScroll = false;
+        scroller.vel = Math.max(-INERTIA.maxVelocity, Math.min(INERTIA.maxVelocity, scroller.vel + e.deltaY * INERTIA.wheelBoost));
+        scroller.mode = 'momentum';
+        startLoop();
+      }, { passive: false });
+
+      window.addEventListener('resize', () => { if (scroller.mode === 'idle') updateLensPhysics(); });
+    })();
+
+    /* ---------- sectors ---------- */
+    function syncPlusButton() {
+      const btn = document.getElementById('sector-plus-btn');
+      if (!btn) return;
+      const show = currentPage === 1 && sectors.some((s) => s.active);
+      btn.classList.toggle('hidden', !show);
+      btn.classList.toggle('flex', show);
+    }
+
+    function renderSectorGrid() {
+      syncPlusButton();
+      const container = document.getElementById('sector-grid');
+      container.innerHTML = '';
+      if (!sectors.some(s => s.active)) {
+        container.innerHTML = `
+          <button onclick="openSectorModal()" class="col-span-2 flex flex-col items-center justify-center text-center py-10 active:scale-95 transition-transform">
+            <span class="w-16 h-16 rounded-full border border-satin-dark/25 bg-white/70 shadow-sm flex items-center justify-center text-3xl font-light text-satin-dark">+</span>
+            <span class="mt-5 text-sm font-semibold text-satin-dark tracking-tight">Please choose your sectors</span>
+            <span class="mt-1.5 text-xs text-satin-muted leading-relaxed">Select the topics you'd like to follow.</span>
+          </button>`;
+        return;
+      }
+      sectors.filter(s => s.active).forEach(sector => {
+        const freshDotHTML = sector.isFresh ? `<div class="absolute top-3.5 right-3.5 w-1.5 h-1.5 rounded-full bg-blue-500 shadow-[0_0_6px_rgba(59,130,246,0.6)]"></div>` : '';
+        container.insertAdjacentHTML('beforeend', `
+          <div onclick="openSectorDetail('${esc(sector.id)}')" class="squircle-card aspect-[1.7/1] p-4 flex flex-col justify-between cursor-pointer relative">
+            ${freshDotHTML}
+            <div class="text-satin-dark/80">${sector.icon}</div>
+            <div class="text-xs font-semibold text-satin-dark tracking-tight">${esc(sector.title)}</div>
+          </div>
+        `);
+      });
+    }
+
+    function openSectorDetail(sectorId) {
+      const sector = sectors.find(s => s.id === sectorId);
+      if (!sector) return;
+      document.getElementById('detail-title').innerText = sector.title;
+      document.getElementById('detail-updated').innerText = lastUpdatedLabel;
+      document.getElementById('detail-thesis').innerText = sector.thesis || '';
+      const newsListContainer = document.getElementById('detail-news-list');
+      newsListContainer.innerHTML = '';
+      sector.news.forEach((item, idx) => {
+        const headline = typeof item === 'string' ? item : item.title;
+        newsListContainer.insertAdjacentHTML('beforeend', `
+          <div onclick="openNewsModal('${esc(sector.id)}', ${idx})" class="py-3.5 flex items-center justify-between cursor-pointer group hover:bg-black/[0.02] px-1 transition-colors">
+            <span class="text-[13.5px] font-semibold text-satin-dark tracking-tight leading-snug pr-3 group-hover:text-black">${esc(headline)}</span>
+            <span class="text-satin-muted/70 text-xs group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-satin-dark transition-transform">↗</span>
+          </div>
+        `);
+      });
+      const detailPage = document.getElementById('sector-detail-page');
+      detailPage.classList.remove('translate-x-full');
+      detailPage.classList.add('translate-x-0');
+    }
+
+    function renderSectorToggleList() {
+      const list = document.getElementById('sector-toggle-list');
+      list.innerHTML = '';
+      sectors.forEach(sector => {
+        list.insertAdjacentHTML('beforeend', `
+          <div onclick="toggleSector('${esc(sector.id)}')" class="flex items-center justify-between px-3.5 py-2.5 rounded-2xl border border-satin-dark/10 bg-white cursor-pointer hover:bg-black/[0.02] transition-colors">
+            <div class="flex items-center space-x-2.5"><span class="text-satin-dark/70">${sector.icon}</span><span class="text-xs font-medium text-satin-dark">${esc(sector.title)}</span></div>
+            <div class="w-9 h-5 rounded-full transition-colors flex items-center px-0.5 ${sector.active ? 'bg-satin-dark justify-end' : 'bg-satin-dark/20 justify-start'}"><div class="w-4 h-4 rounded-full bg-white shadow-sm"></div></div>
+          </div>
+        `);
+      });
+    }
+
+    /* ---------- navigation ---------- */
+    function goToPage(pageIndex) {
+      currentPage = pageIndex;
+      document.getElementById('slider').style.transform = `translateX(-${pageIndex * 50}%)`;
+      const dot0 = document.getElementById('dot-0'), dot1 = document.getElementById('dot-1'), monthLabel = document.getElementById('macro-month-label'), plusBtn = document.getElementById('sector-plus-btn');
+      if (pageIndex === 0) {
+        dot0.classList.replace('opacity-30', 'opacity-100'); dot1.classList.replace('opacity-100', 'opacity-30');
+        monthLabel.classList.remove('hidden'); plusBtn.classList.add('hidden'); plusBtn.classList.remove('flex');
+      } else {
+        dot1.classList.replace('opacity-30', 'opacity-100'); dot0.classList.replace('opacity-100', 'opacity-30');
+        monthLabel.classList.add('hidden'); syncPlusButton();
+      }
+    }
+
+    function closeSectorDetail() {
+      const detailPage = document.getElementById('sector-detail-page');
+      detailPage.classList.remove('translate-x-0');
+      detailPage.classList.add('translate-x-full');
+    }
+
+    function openMacroModal(index) {
+      const item = macroEvents[index];
+      if (!item || item.marker) return;
+      document.getElementById('modal-date').innerText = item.date;
+      document.getElementById('modal-title').innerText = item.headline + ' (' + item.delta + ')';
+      document.getElementById('modal-cause').innerText = item.cause || '';
+      document.getElementById('modal-impact').innerText = item.impact || '';
+      document.getElementById('modal-transmission').innerText = item.transmission || '';
+      document.getElementById('macro-modal').classList.remove('opacity-0', 'pointer-events-none');
+      document.getElementById('macro-sheet').classList.remove('translate-y-full');
+    }
+
+    function closeMacroModal() {
+      document.getElementById('macro-sheet').classList.add('translate-y-full');
+      document.getElementById('macro-modal').classList.add('opacity-0', 'pointer-events-none');
+    }
+
+    function openSectorModal() {
+      renderSectorToggleList();
+      document.getElementById('sector-modal').classList.remove('opacity-0', 'pointer-events-none');
+      const card = document.getElementById('sector-modal-card');
+      card.classList.remove('scale-95'); card.classList.add('scale-100');
+    }
+    function closeSectorModal() {
+      document.getElementById('sector-modal').classList.add('opacity-0', 'pointer-events-none');
+      const card = document.getElementById('sector-modal-card');
+      card.classList.remove('scale-100'); card.classList.add('scale-95');
+    }
+    // Sector on/off choices are remembered on this device (new sectors default to ON).
+    const SECTOR_PREF_KEY = 'ee.sectorPrefs.v1';
+    const ASK_SECTORS_ON_FIRST_RUN = true; // set to false to start with every sector switched on instead
+    function loadSectorPrefs() {
+      try { return JSON.parse(localStorage.getItem(SECTOR_PREF_KEY) || '{}') || {}; } catch (e) { return {}; }
+    }
+    function saveSectorPrefs() {
+      try {
+        const m = {};
+        sectors.forEach((s) => { m[s.id] = !!s.active; });
+        localStorage.setItem(SECTOR_PREF_KEY, JSON.stringify(m));
+      } catch (e) { /* storage unavailable: choices just won't persist */ }
+    }
+    function applySectorPrefs() {
+      let raw = null, storageOk = true;
+      try { raw = localStorage.getItem(SECTOR_PREF_KEY); } catch (e) { storageOk = false; }
+      if (ASK_SECTORS_ON_FIRST_RUN && storageOk && raw === null) {
+        sectors.forEach((s) => { s.active = false; }); // first visit: let the user choose
+        return;
+      }
+      const m = loadSectorPrefs();
+      sectors.forEach((s) => { if (Object.prototype.hasOwnProperty.call(m, s.id)) s.active = !!m[s.id]; });
+    }
+    function toggleSector(sectorId) {
+      const sector = sectors.find(s => s.id === sectorId);
+      if (sector) { sector.active = !sector.active; saveSectorPrefs(); renderSectorGrid(); renderSectorToggleList(); }
+    }
+
+    function openNewsModal(sectorId, newsIndex) {
+      const sector = sectors.find(s => s.id === sectorId);
+      if (!sector || !sector.news[newsIndex]) return;
+      const item = sector.news[newsIndex];
+      document.getElementById('news-modal-title').innerText = typeof item === 'string' ? item : item.title;
+      document.getElementById('news-modal-source').innerText = typeof item === 'string' ? 'Global Editorial' : (item.source || 'Google News');
+      document.getElementById('news-modal-link').href = typeof item === 'string' ? 'https://news.google.com' : safeUrl(item.url);
+      document.getElementById('news-modal').classList.remove('opacity-0', 'pointer-events-none');
+    }
+
+    function closeNewsModal() { document.getElementById('news-modal').classList.add('opacity-0', 'pointer-events-none'); }
+
+    /* ---------- swipe (horizontal only) ---------- */
+    let touchStartX = 0, touchStartY = 0;
+    const mainArea = document.querySelector('main');
+    mainArea.addEventListener('touchstart', e => {
+      touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
+    }, { passive: true });
+    mainArea.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].screenX - touchStartX;
+      const dy = e.changedTouches[0].screenY - touchStartY;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.5) return; // ignore vertical-ish gestures
+      if (dx < 0 && currentPage === 0) goToPage(1);
+      else if (dx > 0 && currentPage === 1) goToPage(0);
+    }, { passive: true });
+
+    /* ---------- date rollover ---------- */
+    function refreshForToday(scroll) {
+      buildMacroEvents();
+      renderMacroTimeline();
+      if (scroll) setTimeout(scrollToToday, 150);
+    }
+    function checkDayChanged() {
+      if (dayKey(startOfToday()) !== renderedDayKey) refreshForToday(true);
+    }
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) checkDayChanged(); });
+    window.addEventListener('focus', checkDayChanged);
+    setInterval(checkDayChanged, 60000);
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(() => {}); });
+    }
+
+    (function initDetailSwipeBack() {
+      const d = document.getElementById('sector-detail-page');
+      if (!d) return;
+      let x0 = 0, y0 = 0;
+      d.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+      d.addEventListener('touchend', (e) => {
+        const dx = e.changedTouches[0].clientX - x0;
+        const dy = e.changedTouches[0].clientY - y0;
+        if (dx > 70 && Math.abs(dx) > Math.abs(dy) * 1.5) closeSectorDetail();
+      }, { passive: true });
+    })();
+
+    (function initPopupDismiss() {
+      const popups = [
+        { modal: 'macro-modal', card: () => document.getElementById('macro-sheet'), close: closeMacroModal },
+        { modal: 'sector-modal', card: () => document.getElementById('sector-modal-card'), close: closeSectorModal },
+        { modal: 'news-modal', card: () => document.querySelector('#news-modal > div'), close: closeNewsModal }
+      ];
+
+      popups.forEach(({ modal, card, close }) => {
+        const m = document.getElementById(modal);
+        const c = card();
+        if (!m || !c) return;
+
+        // 1) Tap the dimmed area outside the popup to close it
+        let downOnBackdrop = false;
+        m.addEventListener('pointerdown', (e) => { downOnBackdrop = (e.target === m); }, true);
+        m.addEventListener('click', (e) => {
+          if (downOnBackdrop && e.target === m) close();
+          downOnBackdrop = false;
+        });
+
+        // 2) Drag the popup downward to close it
+        let x0 = 0, y0 = 0, dy = 0, t0 = 0, tracking = false, decided = false;
+        c.addEventListener('touchstart', (e) => {
+          const list = e.target.closest ? e.target.closest('#sector-toggle-list') : null;
+          if (list && list.scrollTop > 0) { tracking = false; return; } // let the list scroll first
+          tracking = true; decided = false; dy = 0;
+          x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = performance.now();
+        }, { passive: true });
+
+        c.addEventListener('touchmove', (e) => {
+          if (!tracking) return;
+          const ddx = e.touches[0].clientX - x0;
+          const ddy = e.touches[0].clientY - y0;
+          if (!decided) {
+            if (Math.abs(ddy) < 6 && Math.abs(ddx) < 6) return;
+            decided = true;
+            if (ddy <= 0 || Math.abs(ddx) > Math.abs(ddy)) { tracking = false; return; } // only downward drags
+          }
+          dy = Math.max(0, ddy);
+          if (e.cancelable) e.preventDefault();
+          c.style.transition = 'none';
+          c.style.transform = `translateY(${dy}px)`;
+        }, { passive: false });
+
+        const end = () => {
+          if (!tracking || !decided) { tracking = false; return; }
+          tracking = false;
+          const fast = dy / Math.max(1, performance.now() - t0) > 0.6; // px per ms
+          if (dy > 90 || (fast && dy > 30)) {
+            c.style.transition = 'transform 0.2s ease-out';
+            c.style.transform = 'translateY(110%)';
+            setTimeout(close, 180);
+            setTimeout(() => { c.style.transition = ''; c.style.transform = ''; }, 420);
+          } else {
+            c.style.transition = 'transform 0.2s ease-out';
+            c.style.transform = 'translateY(0)';
+            setTimeout(() => { c.style.transition = ''; c.style.transform = ''; }, 220);
+          }
+        };
+        c.addEventListener('touchend', end, { passive: true });
+        c.addEventListener('touchcancel', end, { passive: true });
+      });
+
+      // Desktop: Esc closes whatever is open
+      document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        [['news-modal', closeNewsModal], ['sector-modal', closeSectorModal], ['macro-modal', closeMacroModal]].forEach(([id, fn]) => {
+          const el = document.getElementById(id);
+          if (el && !el.classList.contains('pointer-events-none')) fn();
+        });
+        const d = document.getElementById('sector-detail-page');
+        if (d && d.classList.contains('translate-x-0')) closeSectorDetail();
+      });
+    })();
+
+    window.onload = async function () {
+      await loadLiveBriefingData();
+      await loadMacroEvents();
+      applySectorPrefs();
+      buildMacroEvents();
+      renderMacroTimeline();
+      renderSectorGrid();
+      setTimeout(scrollToToday, 150);
+    };
+  </script>
+</body>
+</html>
