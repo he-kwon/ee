@@ -1,0 +1,131 @@
+{
+  "note": "Hand-verified release calendar. Times are US Eastern. Dates come from the Fed, BLS, BEA, Census, ISM and ECB schedules and can move; check the publisher before relying on a date.",
+  "macroEvents": [
+    {
+      "date": "2026-11-18",
+      "headline": "FOMC Minutes (Oct 27–28)",
+      "delta": "2:00 PM ET",
+      "src": "Fed",
+      "cause": "Detailed record of the Committee's October debate on inflation, jobs and the path of policy.",
+      "impact": "Markets parse the tone for hints on the next rate move, which shifts Treasury yields and rate-cut pricing.",
+      "transmission": "Hawkish or dovish wording reprices duration-sensitive sectors such as biotech and long-cycle tech."
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "PCE & GDP Q3 (2nd est.)",
+      "delta": "8:30 AM ET",
+      "src": "BEA",
+      "cause": "Personal Income and Outlays carries the PCE price index, the Fed's preferred inflation gauge, alongside the second look at third-quarter GDP.",
+      "impact": "Inflation and growth revisions feed straight into rate expectations and the dollar.",
+      "transmission": "Firm growth with sticky inflation keeps real rates high for capital-intensive grids and utilities."
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "ISM Manufacturing PMI",
+      "delta": "10:00 AM ET",
+      "src": "ISM",
+      "cause": "Survey of purchasing managers. A reading above 50 signals expansion, and new orders are watched as a leading signal.",
+      "impact": "Strong readings lift cyclical yields and industrial commodity prices; weak readings do the opposite.",
+      "transmission": "A key read-through for power equipment, copper demand and defense supply chains."
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Nonfarm Payrolls (Nov)",
+      "delta": "8:30 AM ET",
+      "src": "BLS",
+      "cause": "Monthly jobs report. Payroll growth, the unemployment rate and wages show how fast the labor market is cooling.",
+      "impact": "A large surprise moves 2-year yields and December rate-cut odds within minutes.",
+      "transmission": "Shapes consumer credit expectations and the equity risk premium into year-end."
+    },
+    {
+      "date": "2026-12-09",
+      "headline": "FOMC Rate Decision",
+      "delta": "2:00 PM ET · Dot Plot",
+      "src": "Fed",
+      "cause": "The Committee announces its rate decision and publishes updated projections (the dot plot) for rates, growth and inflation.",
+      "impact": "The dots reset expectations for the 2027 policy path, moving Treasury yields, the dollar and rate-cut pricing.",
+      "transmission": "Sets the cost-of-capital baseline for 2027 AI capex, biotech funding and grid budgets."
+    },
+    {
+      "date": "2026-12-10",
+      "headline": "US CPI (Nov)",
+      "delta": "8:30 AM ET",
+      "src": "BLS",
+      "cause": "November consumer prices show whether shelter and services inflation are still easing.",
+      "impact": "A hotter or softer core print shifts 2-year yields and rate-cut expectations right after the release.",
+      "transmission": "Rate-sensitive sectors such as biotech and utilities react first, because their valuations lean on discount rates."
+    },
+    {
+      "date": "2026-12-16",
+      "headline": "US Retail Sales (Nov)",
+      "delta": "8:30 AM ET",
+      "src": "Census",
+      "cause": "First look at holiday-season consumer spending, a key gauge of demand strength.",
+      "impact": "Strong sales support growth expectations and lift yields; weak sales raise the odds of slower growth.",
+      "transmission": "Feeds into consumer-facing sectors and the capex plans of companies that depend on demand."
+    },
+    {
+      "date": "2026-12-17",
+      "headline": "ECB Rate Decision",
+      "delta": "Day 2 · Press Conf.",
+      "src": "ECB",
+      "cause": "The European Central Bank announces its policy decision at the end of its two-day December meeting.",
+      "impact": "Diverging ECB and Fed paths move EUR/USD and cross-border capital flows into US credit.",
+      "transmission": "Dollar moves change the translated earnings of US companies with large European sales."
+    },
+    {
+      "date": "2026-12-23",
+      "headline": "PCE & GDP Q3 (3rd est.)",
+      "delta": "8:30 AM ET",
+      "src": "BEA",
+      "cause": "November Personal Income and Outlays, with the PCE price index, lands alongside the third estimate of third-quarter GDP.",
+      "impact": "The last inflation reading before year-end feeds January rate expectations, and GDP revisions can shift growth views.",
+      "transmission": "Rate-sensitive sectors tend to react to the inflation reading."
+    },
+    {
+      "date": "2026-12-30",
+      "headline": "FOMC Minutes (Dec 8–9)",
+      "delta": "2:00 PM ET",
+      "src": "Fed",
+      "cause": "Record of the December discussion, including how members viewed the new projections.",
+      "impact": "Can shift late-year yields if the tone differs from the post-meeting press conference.",
+      "transmission": "Thin year-end liquidity can amplify moves in duration-sensitive sectors."
+    },
+    {
+      "date": "2027-01-08",
+      "headline": "Nonfarm Payrolls (Dec)",
+      "delta": "8:30 AM ET",
+      "src": "BLS",
+      "cause": "December jobs data opens the year and shows whether hiring is cooling or stabilizing.",
+      "impact": "Anchors January FOMC expectations and the direction of 2-year yields.",
+      "transmission": "Sets the tone for rate-sensitive sectors at the start of the year."
+    },
+    {
+      "date": "2027-01-13",
+      "headline": "US CPI (Dec)",
+      "delta": "8:30 AM ET",
+      "src": "BLS",
+      "cause": "The final inflation print of 2026, closely watched ahead of the January FOMC.",
+      "impact": "A surprise can move rate-cut pricing and long-end yields.",
+      "transmission": "Directly affects discount-rate-sensitive valuations in biotech and utilities."
+    },
+    {
+      "date": "2027-01-15",
+      "headline": "US Retail Sales (Dec)",
+      "delta": "8:30 AM ET",
+      "src": "Census",
+      "cause": "The full holiday-season spending picture for December.",
+      "impact": "Confirms or challenges the soft-landing growth narrative, and yields react accordingly.",
+      "transmission": "A read-through for consumer-facing sectors' early-2027 guidance."
+    },
+    {
+      "date": "2027-01-27",
+      "headline": "FOMC Rate Decision",
+      "delta": "2:00 PM ET",
+      "src": "Fed",
+      "cause": "The first policy decision of 2027, and the first meeting after the December projections.",
+      "impact": "Sets the tone for first-quarter rate expectations across Treasuries, FX and equities.",
+      "transmission": "The cost-of-capital baseline for AI, biotech and grid spending early in the year."
+    }
+  ]
+}
