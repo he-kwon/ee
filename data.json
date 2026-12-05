@@ -1,18 +1,18 @@
 {
   "monthLabel": "DEC 2026 · ET",
-  "updatedAt": "Dec 05 · 04:54 ET",
+  "updatedAt": "Dec 05 · 18:15 ET",
   "macroEvents": [],
   "sectors": [
     {
       "id": "ai-chips",
       "title": "AI & Chips",
       "active": true,
-      "isFresh": false,
+      "isFresh": true,
       "news": [
         {
-          "title": "INTC Stock Price | Intel Corp. Stock Quote (U.S.: Nasdaq)",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yZUdFSEEyU0IySTV1cjFmRTFyRE9nbnVHYlo5RlNfNms1eUEwbnVSRWV5UVNaVDhrWE1sUkNFckpTcXJ4bFpUXzhBOWtHV2ZWM2VsN25GTkthV1pL?oc=5",
-          "source": "MarketWatch"
+          "title": "Chip Industry Week In Review",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVkdGWXRjZFhoRlB1bTBMbVRqRlUzNllqdklpU01JamdsaVJXM3RwMFhRVlRvNGpkRmxQcDI0U1FTUEpzYUpwdmtPUGxnSTMyamQ5eUZVNG5NNmVmRnNCaTVXeDVOM3BEU1lzY3pn?oc=5",
+          "source": "Semiconductor Engineering"
         },
         {
           "title": "Intel Foundry customers mulling equity investments, CFO reveals — 'We do not need to raise money,' company says prepayments also being considered",
@@ -20,14 +20,14 @@
           "source": "Tom's Hardware"
         },
         {
-          "title": "Chip Industry Week In Review",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVkdGWXRjZFhoRlB1bTBMbVRqRlUzNllqdklpU01JamdsaVJXM3RwMFhRVlRvNGpkRmxQcDI0U1FTUEpzYUpwdmtPUGxnSTMyamQ5eUZVNG5NNmVmRnNCaTVXeDVOM3BEU1lzY3pn?oc=5",
-          "source": "Semiconductor Engineering"
+          "title": "Samsung Electronics says it has sites for 11 semiconductor fabs in US",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaYktVSmpXeER1SlJiS0xSTkxrRi0yMGc3S1lZc29VdURqMF9NSXRpRm1MVU5rMkYtT0pmdlg4UkVZS19SQm02TkVRQXdXZnNvcTZTQi1aYw?oc=5",
+          "source": "헤럴드경제"
         },
         {
-          "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028?",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
-          "source": "24/7 Wall St."
+          "title": "Toward a Trillion Transistor GPU",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDAtbXlSQXE3dUdDYjFmTjJRRVc4N1FMcEFFRVVaQkp3anFhVkpJb0R5YmpxeTV3ZGtTcWxTWGZnbXF4RzZRQUhyVWtqcUd4TTRHRl9ma29aSHo4dmR6U2pkZ2dzTWZLWjBValRuSFY0VEVrNS1XZ3ZFc1dPdEp1VjVtZlNLZw?oc=5",
+          "source": "IEEE Spectrum"
         }
       ],
       "thesis": "Institutional flows in AI & Chips remain anchored around supply-chain bottlenecks and capital allocation discipline. Recent headlines highlight shifting pricing power and policy sensitivity across market leaders. Monitor upcoming macro rate prints for near-term valuation multiple expansion or compression."
@@ -49,14 +49,14 @@
           "source": "WSJ"
         },
         {
-          "title": "Treasury Yields Stabilize at High Levels",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ?oc=5",
-          "source": "WSJ"
+          "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
+          "source": "Bloomberg.com"
         },
         {
-          "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
-          "source": "Bloomberg.com"
+          "title": "Treasury Yields Rise for Week Despite Jobs-Related Decline",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVzRWdlEwSlN1SU82NFR2TDduamVva1JQVV9Nc3NUT210anRfY2lMSzFHYmlCdkdnZXY5d2xVczFzSTFxdVR5X3NtODJTSkZ2cnJESlBqZTRybVZlOTRaZ3Atc3FhQU9rOUlvdkVEMFFNeTdqTmhXTWZwckx2MHVTRw?oc=5",
+          "source": "WSJ"
         }
       ],
       "thesis": "Institutional flows in Rates & Bonds remain anchored around supply-chain bottlenecks and capital allocation discipline. Recent headlines highlight shifting pricing power and policy sensitivity across market leaders. Monitor upcoming macro rate prints for near-term valuation multiple expansion or compression."
@@ -68,24 +68,24 @@
       "isFresh": true,
       "news": [
         {
-          "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5",
-          "source": "CNBC"
-        },
-        {
           "title": "COMMENTARY: Grid investment is the next big energy boom",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLVRyVzN6WDgtUEtrWHh2U2k1SHh5a0RvMjR0cXNJdlRYbE81MVlVUzhhSTBObDJBa3R3X1FXTEl5VlJaVHdnYWd2VUxPTzZJZ2g1Nll1X0ZVS1RkQzBKMy14dWJKREs1WURuVTdoUEhGR0c5MnVTODVQeEd4ZWVIYWVjNWF4RUtVUWZaRDFzckVYRVoxSjhwa2RjVXZyMEplYmNBMTBfMjVLaDdp?oc=5",
           "source": "Reuters"
         },
         {
-          "title": "WeaveGrid Brings GM Electric Vehicles into BGE Smart Charge Management Program – Company Announcement",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa2J5MUV6X3lCaXJqOUFaQVRjckNiRmNtNUZDMUdXYnhwc0dEZ0Y1MWw0bFVOUzU3dHo0RkpVRllTdVBKVE1VcVFnejRUTlRrUG50bDh1MFlicXhtdWZCWl9KdGw4aVRnd0JqU1NraGg2aEZvR2xVc0ZmcHFDMjAxUnZRNGh2b2JaWTU4d1BiZWRMYVRGUWZVWA?oc=5",
-          "source": "Financial Times"
+          "title": "WCC Stock Price | Wesco International Inc. Stock Quote (U.S.: NYSE)",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OVDV1UTN1WFJ6eW1jTWctWmNOaktBUzBqbnZPNy1tWjhITDB2akdidGsxanB0TzgwdlBSanRZRHZFbmZmUFpxY1lqdFZvMERmRUpPZ0FQRUxiZVk?oc=5",
+          "source": "MarketWatch"
         },
         {
-          "title": "Green",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CMzlVajEtVkRuN1lINlluVzJDdGcwU2hjNmVDYXZqNUtFQVJzNXlxa3BiYUI1UFQxLXNmODJ1aTFzWG9pU0tJaE4tdmF4a1F6Q2ppTjZXYV9TcU5DT2hGZllhYw?oc=5",
-          "source": "Bloomberg.com"
+          "title": "CUPu.CXX",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCRU1CdmxyNjFJUzlDX0N6Tnh3UWFqR3BJdTlmNGxRT0E0SGVGQzhsek1LLXIxRUNzQVRyTmlsLUtqYXNDbFZVSzJWZzNOYnhLZVdjeVpaTU80OTZSSlF3aXB6M1NZV0FHQi1v?oc=5",
+          "source": "Reuters"
+        },
+        {
+          "title": "AI data centers are reserving electricity years in advance, and households could end up paying for forecasting mistakes",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtNHFfcjlRMzlBdTRsVnRPcFFOSDUzNDhsQ2w5YlhXemZnWWZDUVNtZ1Fuc2ZJWGcxaXRzb3RUTThTeGZOakpRN3d5NklWbkI0ejFTc0JRekRoUEhiN1pTTWVvcw?oc=5",
+          "source": "CryptoSlate"
         }
       ],
       "thesis": "Institutional flows in Power & Grid remain anchored around supply-chain bottlenecks and capital allocation discipline. Recent headlines highlight shifting pricing power and policy sensitivity across market leaders. Monitor upcoming macro rate prints for near-term valuation multiple expansion or compression."
@@ -94,7 +94,7 @@
       "id": "biotech",
       "title": "Biotech",
       "active": true,
-      "isFresh": true,
+      "isFresh": false,
       "news": [
         {
           "title": "Pharmageddon",
@@ -116,16 +116,6 @@
       "isFresh": true,
       "news": [
         {
-          "title": "Why AI Is Raising New Fears About Encryption Security",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdy1YNGxwSHBpeGZVM3dpZ01NUnhQTzVKUHNabjh2U1hvdkFpbi1UaEs2dUl5MkUxYTlrcUxreDhhbE93dlBUZUt3X2RPOGZwOHZVWnJKbjdKWGxaaVBVVWhkYzhJMW1HbEVtS0ptdGlYM1VEUDl6cDQwLTB2dFI4R3B4eXB2b0plT015OEMySW43OHpiekxJZmgxYk1OWXJTMlRKUFZTTTAtb0JZZ3lqYlBZYTVCNFp0ZzJR?oc=5",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Why Even Bitcoin Diehards Are Bailing on Crypto",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWXh5SkVzX3pBYzE4XzVIa1BqcU50MXVGT05ZTmJOXzRZMW5FMDJSLVhlcldMTHJOYzc3T3hWUXpVMUlfNXVsdXJPVXVQOS1DUjRoZURReV9QQXR6X2VVNmFKYVozXzBWcG9ZSU1qb3lXZU95RGN2SS1GbWxEU1BKQ0Q4c29xcTBBU0dRVjBPUjV6cElYZHpXWVFNcEkyY0hjLUUzRzJkM0RReWF4VS1ldEg1ZnJxVUFreXEwQg?oc=5",
-          "source": "Bloomberg.com"
-        },
-        {
           "title": "AI’s First Victim May Turn Out to Be Crypto: Merryn Talks Money",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWU0yTGgtX21DTTZmWnZsUlNzTVBWZ0dCZi0tZGNjdlpsVFlkYXZBQmg4SzhLNXZIa2ZzZG5IdV95Z2tYVDB2X1pzZUpGSzF3ZXhUcGpEb3FLaWZ1LWRERTlDeV9RdENCYUR3cFdXcXVQUUVpR0FjUXljV0lYc0Rvb2dRaFBwZks5SkU1Yy1aSDRIMUo0X2N4OUszN3JDOVBwZE1zNnN0MmMyT3dMM0hiTnBXekFqY0U?oc=5",
           "source": "Bloomberg.com"
@@ -134,6 +124,16 @@
           "title": "IonQ Selected for UK's ProQure National Quantum Computing Program; Becomes Only Company with Validation from Multiple UK and U.S. National Quantum Programs – Company Announcement - FT.com",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb19CWnhKZms2QlAwaWJDS0NTSTNWRlFIYVowcU5YaEFJWTlRNTZ4WDhhbUx4WVlVQWJtZ0N1d185U3ZEY3N2N1FWT2V2YVhjclRJdnFseXF5UndrOGQxQ3ZCYnhhVE9hT1c2VlRqVEdvX0x5UHZwajhKVmgtOUx4bXJiTFVOZ1FNd3FYY2J3cE8zbFdKTmpGU09GZU1jcF95VmxtVzhR?oc=5",
           "source": "Financial Times"
+        },
+        {
+          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing – Company Announcement",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTXFJYmxScDhYN2xyaHBwYWlaWXZKZVJHNExpNHlHNEN2aVdDZVVHVFVlaTE4T1V6UnRtdjhvbGJUOVN5bHExWDV0c085aWRWWExwanBFM1lQTGtEMXBTZ3otallrVHVmZXloeEF4ZkhGeGZHMXFaSWFSajZJVWRMX0lIUnFDOEVwel9zMlJOT3NwMS04OHVfUA?oc=5",
+          "source": "Financial Times"
+        },
+        {
+          "title": "Q-Day Cometh: Time Running Out to Protect Classified Info from Quantum Decryption",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUU5kT2tzSXlBLUhXNmdDOGJUQlcwX0R3dlN3N2ZCSmpwblozTDZsUDdxa3lJYzVodVdjb196dVMyRlVxTHBHRmN2MUluYkpfVUcyMFl6M2FpV2Z5d1A0a2hCVUpKTXJQX0drTXotbGo2TTJpTHg4TkQ0Rk5aMGFNei05QjlzbU9vZXZick9OQVA1OXJXMEcwNVRCUFFrMkFCakZIVzJsTThZM3BoVnBIQjJFUF9URTczY1Vma1F6VlBkVHpr?oc=5",
+          "source": "National Defense Magazine"
         }
       ],
       "thesis": "Institutional flows in Quantum remain anchored around supply-chain bottlenecks and capital allocation discipline. Recent headlines highlight shifting pricing power and policy sensitivity across market leaders. Monitor upcoming macro rate prints for near-term valuation multiple expansion or compression."
@@ -145,24 +145,24 @@
       "isFresh": true,
       "news": [
         {
-          "title": "Lockheed’s New Missile Shows a Path Forward for Defense Primes",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZWxnM1A2WU42ZEJOa2l4YXJZaXFQTzU4THE2NVBDSDNMbENhQzF0ZEpOaVlNSUIydW1JbTk4ZmUwMXpmYi1DMmIxU3ZBNm1fRmxnNEVLZ0JwMkgxa1I3a0dMSThHck9MOWs4ZTRJLURMM0MwQWwxVE1ZejF1bEdMalppZi1reDF4TEpj?oc=5",
-          "source": "Barron's"
+          "title": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcFJvLXJWM1RmWUZrTm44NWRwUklULTlSc0stNlRabTFPRTEtUGNmdHctbGU0WkNGR0t5QURIMDlqNE9JV3JlR2FmbjBmbnI5Rl9JcW9McWZ3MGVjUjdzV2ZXaU45Z3JFSXhiTkJIM2FqN3RjckhJY3JHNjdUU3NVREF2bkJta1ZPcy1OOW53c25lY3ExaGxCdF8ySTBfWENlNE5OdDItTENFMWMwU2Y0cWg0bjVXTVdmR0dTa2xoTHk?oc=5",
+          "source": "WSJ"
         },
         {
           "title": "The Pentagon Is Pouring Money Into Drones: Here’s Which Stock Wins the Defense Dollars.",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZjN4eDFmMUUzd1RrLUt4aU8weVVhU3RyRXR4bHJ1VXVfUThuYy16X3prSGxMczl2NUdqLXJ2T0NtN0RYX2s1NmlZOHBfbnAteW1fczFobmxrc1l4UUMxWGRkRFVnTGxZWDZzNUhqNFVMdnRIczVEcVB5ckhNMFJXWTE4eXhaRERCVGRmUWNTcS1yc1Rnc0NldUh1N052cmZ2LUE?oc=5",
-          "source": "Nasdaq"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWdjcmE4NjZxQ2kyOTRqVzB0dFlQZHdmVV9FN1FHNTAxRjQxNHZRbHVFNkVwcUcxUWE5RG1kNVdMeS1fY0xwSjlTODNOZkVyaWN3bC1nVzVDcmJlWDRwTHFQcTgxaUpHYUNPSGZZTzJYUUN3d3hneHhObkdQSVZUY1kyVmZlUG5fNzh0aDBGVmNJXzh5NzJwUDhyYnpzMjlscF9udVhGa01BaW1ObncwTWF4Z2JLbi13UEZsb3FvLWdLQk1VdGc?oc=5",
+          "source": "The Motley Fool"
         },
         {
-          "title": "Powerus Passes Its 1,500-Drone Delivery Test—Now Comes the $82 Million Challenge",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkFwVjVySkNsQXFyYmJJVEhqRmUyRDlVUnFwTXc2a3R3M1pxX0p2dHZwSWxiOGZUNEZ0Ym5MejdrY05tZXNCa2NvVkFMV25YWEJZZWVxTEZ3SWMxdTlJU0hRRjVUWjdYZ1hiTVVYQTZodlFmMy1fVFVTbFFMdjlGQXFSRkY4VlcxTWU0UTJiM2hfbE9GTWdaX0NpeFFPWi1GdzUyUUdwOXJwdlVOSTdqWnhHdVZwRzhNWUYzeUJEY0JNWThHZ0o2c1BlX3JsY1U3RmRCU3puSQ?oc=5",
-          "source": "TradingView"
+          "title": "CycloKinetics Wins $86.3 Million Pentagon Award to Scale Alternative Aviation and Aerospace Fuel Manufacturing",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DeXFfa0VieFNYWVZnOHhRSzA5ME90ZVlzWDlWSE40bkJ1aUpad2F6UGNCbFktU1hhNlRNemR5UjNmQUxGTkd4Vi1fUDI5ay1IX2dIT1JsTDdoTFBYWHNfeWF3aXlTejg0YXdVQlVsQ1VpRHc?oc=5",
+          "source": "Avi-Go"
         },
         {
-          "title": "Defense And Aerospace Stocks To Watch And Industry News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjd0emVpMjhDLXNuUjJCZzZ0eXM4NjhrZjNrdTVZTU9yTjBBUHdKQi1tNFYzbFBjMEZvdmdfZ2tyTHM2bHBMRWNmeUFlNnY4a1pnWXozYTVyRFVZOGpNYm1WM0NuWmN4ZUZlbTVKcnZmTDJBcUYwV1ZORmdUZnkxVGE2UFA0d3BkemdKak13bVk?oc=5",
-          "source": "Investor's Business Daily"
+          "title": "Grex Defense Hires a Phoenix Ghost Lobbyist Before Showing an Aircraft",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdDRQeVpUM0kxV0xzLXpQME83ZGNvQzZZclJ3cDJCbXFfTzNvT0xKZzNDeGpCNkM1SGFCbnFKbktRNW1iOUFjaHlSZDhBSmNuaDBvbDhQOGJ5RDdkNEtiejlWMG5TV2NpM3piUlR1clAyNjNCdHFkWHJGWDd1TGlrZFRkUnFLYlM3OUotTllYcy10b2c?oc=5",
+          "source": "DroneXL"
         }
       ],
       "thesis": "Institutional flows in Defense remain anchored around supply-chain bottlenecks and capital allocation discipline. Recent headlines highlight shifting pricing power and policy sensitivity across market leaders. Monitor upcoming macro rate prints for near-term valuation multiple expansion or compression."
