@@ -1,6 +1,6 @@
 {
   "monthLabel": "DEC 2026 · ET",
-  "updatedAt": "Dec 20 · 18:12 ET",
+  "updatedAt": "Dec 21 · 18:09 ET",
   "macroEvents": [],
   "sectors": [
     {
@@ -10,31 +10,31 @@
       "isFresh": true,
       "news": [
         {
-          "title": "Micron Plans $25 Billion HBM Packaging Plant in New York, Expected to Create 18,000 Jobs｜Semiconductor Geek",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WdzhVcjFwaGlMNXZ3eHZCOU1ndk05WHlLT0dDTDVxS2tNUERCY3pjdzBRMjVQOW1sR2NPQ2RKRGt6OGx6TFl1VU9GTWJHbm9nUTVKTmhXNkNsOGdyTFpsbjZtNjVDdw?oc=5",
-          "source": "note",
-          "published": "2026-12-19T10:00Z"
+          "title": "TSMC reportedly weighs a memory foundry model for custom 3D DRAM",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekN4LVUxWGlJaFpqcXVKUk5TSml5cVllSG5aVDdoaXBybXdmbEhPb3B3S2UxbHJJTEFTVXNHRjdIQnNHb3M5WkRWVGlEZU9fREtwMF9VTmxGbEZ2RGFxWkVhbEJTWGdmS29JanU4aVlxNlFRbUVhWEZrRDF3ZzRoYUQzNFZtdC1hUXYyUHVZSEFncUxNTFdiZ0xCNEU?oc=5",
+          "source": "MLQ.ai",
+          "published": "2026-12-21T10:48Z"
         },
         {
-          "title": "S&P 500 Sheds $4.5T as Nvidia Drives 60% of AI Slide",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPczFGdEJKa3FVMUVoaTVnUFRIeE1DRkh0YkoxN0VNQ3NBRUJmbjQ4WTduNXMtZXBPNlhqT3dtZG1NVVotOGtwV05qdEVtZ1BCcXNzNXZGQ0Q1cUZsU2VEeUhtM1BNWFE4T2FSWlFuN2w4aWZ5STIxQmtObEFXVE5HUw?oc=5",
-          "source": "AI Weekly",
-          "published": "2026-12-20T12:29Z"
+          "title": "Cloudflare’s $8.6B AI Infrastructure Deal: Why Agentic Workflows Are Driving a New CPU Compute Wave",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdk84YjkwUzZRTkEzWnNBcHRtVUtCQnBOdGVHNVktbG1iVDZKc1VVdk04LUhjMVVnSFFQeTF3Nll3cmYtR1hyNW1jdGx0bVdheHlibk8tdGlsek5Ca0Z2SUpmVE9neG5jLUFORERjVS1ob3BjbkRJZ2wwN2xRUHNLMzJOd0ZmMFZDckFSZ3VpWGhyUUk?oc=5",
+          "source": "MEXC",
+          "published": "2026-12-21T09:28Z"
         },
         {
-          "title": "US Think Tank: Samsung, SK Should Sell HBM Only to US-Approved Firms, Expanding China Sanctions to Customer Controls",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41aTVsTlBxYnB5SEZLT0lYdkpXQklOYXdwQ3QyQ3h0dWJzWVpPY1dybjZlTFNQcV9aR3laVlB4VG5UTktabjFxWE4xUTEzVkRIanhvZF9Nd203ZThIU2pOREVCaDdVWG1oTk53elZiWnlldHBZS1E?oc=5",
+          "title": "AI Chip Demand Drives Semiconductor Plant 'Remodeling'… Production Accelerated via LCD, NAND Facilities",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iS1JILWN0cEdzcjl1dURETlJ3UGw5cTJ5T1E3Z3JBVGxwUkJReXI4ZUtXWlgyWVhzc1VaanFURHNxMURJMWNXZkh0Y0ZKZ0R5aEpSVUVmVjktbjN4RmFhVkNxQUI4MGIyYUl0MTdSaXB1c3JCM1E?oc=5",
           "source": "BigGo Finance",
-          "published": "2026-12-20T09:55Z"
+          "published": "2026-12-21T21:55Z"
         },
         {
-          "title": "Huawei Targets 2M AI Chips in 2027",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12ak9Lb2NNOXg1cDdqSllKZWRCYXVRMWt5OVhyOEZ1d0VLRDVIX0MwQjVHMFNEcjgtc1Nwanh6Nk04dnlQSmFoakFGeklwZlNKQTExVkhuRE9TbFluejgtNHRJWjI5THNpVGVGYl9VczZOUG55Q0Ywc3JkOEM5NEU?oc=5",
-          "source": "TechnoSports Media Group",
-          "published": "2026-12-20T21:29Z"
+          "title": "Every “$50 Billion of AI CapEx” Adds About a Point to S&P Earnings, Goldman Says. Each Hyperscaler Cut Hits Index",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTjg2YnBTdmJuS2gteXpOZVBIQ19sUzQzNUc0d3ZvMFBjQ2xfNFdQb2RBb2FsenpiYzFhZkhnM2lSMVFmdE1uYktwZ0JwWG5sUXhITVFjZ3BPdTBPNUlKTm5qYWtkLW5yUmlVNDY4LTBvbXdmOHl5QkowVjItU2kwQU5Rb0ZITEVReG5BZ3UzaWUxd1pzeFNiX1U1ZUNtV3ZCWk9ET1hGTXBUV2FKcllMeEZuRnlUTlIwZ1dLZXF3ZnMtN0xtTXd5aFB1VXV2QQ?oc=5",
+          "source": "TIKR.com",
+          "published": "2026-12-21T17:48Z"
         }
       ],
-      "thesis": "The main driver in the sector is Nvidia leading an AI market decline while Micron plans a new HBM packaging plant. The capital-flow and positioning trend is characterized by a massive loss in the S&P 500 driven by the AI slide alongside an expanding geopolitical focus on customer controls and restrictions. It is unclear from the headlines how the sector reacts to interest rates or liquidity."
+      "thesis": "AI chip demand and agentic workflows are driving semiconductor plant remodeling alongside a custom 3D DRAM memory foundry model. Capital flows are tied to large infrastructure deals and hyperscaler capital expenditure, where every cut impacts index earnings. The sector's sensitivity to interest rates or liquidity is unclear from the available data."
     },
     {
       "id": "rates-bonds",
@@ -43,31 +43,31 @@
       "isFresh": true,
       "news": [
         {
-          "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTEwY3FWNkRkWmNMbkFYTlppSVNQbjc4WmVlc05KQl9acHhZTElnMGcydzUyaVBfdlNhem9KYmJlbTZUVl9xcXNKVXFxTXFGSGRaeTdZT3g5eTlnOWJEc0w5N0ZKRU44QWJFOWZWOUJTUVJVckFySDNxeG9fOXBZWjlBdXM2cG1GNDFJWVVkRWlIX1JuY3JyTHRtNDN0SmpSWDBMWHctMFpDa3c1cGdZU3hUdWx1czlXMldBNDhVbUh2Uk95Zkl5UlZNYw?oc=5",
+          "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-21T07:40Z"
+        },
+        {
+          "title": "10-Year Treasury Yield Could Retest September Peak in Near Term, BMO Says",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdnVCZzROdTBnVS1jSWo0RjBuTno5MTU3bDNkUWpyM0NKS2s1OHotbS03OWtCZFJKcDdyRnJITUxnUkMtem05REVHT0RINmJ6U3FrVXpvdGdjcjhxcU1ETVJidW5pMjhRLUlOMkx4bm9DSXZVNWRkN0QtTGJDR2dkcTg1S1BuSm05d2ltR05PM29IcGttSGdRMkxqa3Y2aUdnWjlFM2dzS25xRVBKWkFnMXhncW1uMDZHQnc?oc=5",
           "source": "WSJ",
-          "published": "2026-12-20T10:04Z"
+          "published": "2026-12-21T15:32Z"
         },
         {
-          "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
-          "source": "Bloomberg.com",
-          "published": "2026-12-20T20:00Z"
+          "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-21T21:36Z"
         },
         {
-          "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
-          "source": "WSJ",
-          "published": "2026-12-19T08:53Z"
-        },
-        {
-          "title": "TLT | iShares 20+ Year Treasury Bond ETF Overview",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TYmJ6bVVlUnliem1HVFhsRlc5QWR2dFNVN3RZdzFlbmlpbkRtNVZyOTNuREZJaTFNb3JmRU01R0tuWUV4WXFyVGd2cVBOVnNJRGlPRFgxRHJGUQ?oc=5",
-          "source": "MarketWatch",
-          "published": "2026-12-19T00:59Z"
+          "title": "Gold slips to near three-week low as rate-hike bets lift yields",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0U1M2tLblctOU9HdXhNVHVFRy1TazNBdll6MWJBTTd4Z2c0dWRldmJFQWJmU25UbjBoNWw3b2t4UzZ5RnJnOUNjaEVDSGc2VHA1TUlpb0x3Q1NFeS1rQ2RhaHFvM0lOeWViRFFUQXZBSjhRbkgzay15ci1JclFyS1JR0gGHAUFVX3lxTE1Ga1NJNFVHYVNvcXlEMkxrVFNHTWpUanNMS21KQTBVM3ltX1ZuNDEwOHhNVUVxeDVkalhHaDNFTERZcGdScXpBSHVxYkRCYThWTEpfRW9QdTc0QnlJMGtlaS1DeG1CaWQ5dVFiUVpUREZlRUV0RS1oTEFBUW1rX1N5MUZXU3JwQQ?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-21T03:06Z"
         }
       ],
-      "thesis": "The main driver for the sector is the New York Fed Williams headline stating that further tightening will likely be appropriate next year. The capital-flow and positioning trend involves bond traders looking beyond holidays and expecting a testing January. The sensitivity to interest rates or liquidity is unclear from the remaining headlines."
+      "thesis": "The 10-year Treasury yield is rising as rate-hike bets lift yields alongside inflation risks. Capital-flow and positioning trends show investors eying artificial intelligence and oil while gold slips to a near three-week low. Sensitivity to interest rates and liquidity is reflected as the 10-year Treasury yield retakes 5 percent and could retest its September peak in the near term."
     },
     {
       "id": "power-grid",
@@ -76,31 +76,31 @@
       "isFresh": true,
       "news": [
         {
-          "title": "Texas PUC Sets 85% Minimum Grid Bill for Large Data Centers Over 15 Years",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVlkWm9wenBPN19Ic2ctNDhyTDdyb1BTem9Lck55TnJNaEs5VVV2OHdsWGlLY1d2NjBBdFlVVEQwVVgyQk0yUDFFbm1peElqN2lON3ZhNHpBSGpEbW92bU84ZkZ5Q1FZMktvQUI5a1QyOXpGV3ZTZklkaEpGdWNJRmRid00yOGtFekRJMVotRG4zUjNCNmlHYkh3dEM4REpwNm55bHhrOW9YTlctcU5vRUhIYnVyZTFVeXFVbG1B?oc=5",
-          "source": "Energy News Beat",
-          "published": "2026-12-20T21:54Z"
+          "title": "Without Change, In 2027 We Could See Blackouts For Years, Grid Operator Warns",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcS13RzV2ME5JOTVYWmFaOGxiS1VWU3N5dlo5TTA4ZFVCNDk4cWUwYmIxT09qbjFNZlRGVURKaFN1QnIzMmFZY3BhQ3dGQTBnTnlQMWRXSnhrQ0Q1YnlCdlotbzFEcHVnUVB4VHNpZGFudktuNFQyd1JrWUJFeWtaeG95SS1LSkJnZzg1NXV4dkR3cE9pNko1VzVmWU51cmZySDdOcDJpaktJajFVaG5oVGcxSQ?oc=5",
+          "source": "First State Update",
+          "published": "2026-12-21T20:41Z"
         },
         {
-          "title": "Power Struggle: Germany's Ageing Grid Feels The Strain",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWV91cUJUYUNWbEt4RUZ2akVocU9uZFJaYW1GRVJ6UGl4M2V0VUtTVFVkT1F6Z1haY05fMThiWFVFekFkbXV2MmhKZFc4eDR4bm1xakxkU1R2bFBqZFpONUdrbjdMc2tMZkVtSUJBRkMzVW4tWjhzRm93dE9na3luUm8zS2V2Ri0zU2JyWTV0R1ZlZjdBWmlRc3Q2VGhZYURyS3QxTll4dml3M3hjU2pabnBQV3Q?oc=5",
-          "source": "Barron's",
-          "published": "2026-12-20T01:25Z"
+          "title": "PSP Expands Transformer Oil Supply as PLN Plans 108,000 MVA of Substation Capacity",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2M1LWZ5T0FJWTNhSTFicDlSY19fZEFvcS1xYnFKUS1aU20zYllkejVwMGxDOFpFcko0QnR2T2ZQV1NGVFVrRzRRSmw5aERLMXdSajNqaVkxVzVFT1F0dk92YTF2MHVENWdyXzJqTVBMNmcwcmhVQVlUUjAtV0hWc3NESkhWUUprTVF2bW14WlJDMVhzUDVqTFc0VnI0akhwWjB2cDJuWGVYbFU?oc=5",
+          "source": "energynews.pro",
+          "published": "2026-12-21T20:02Z"
         },
         {
-          "title": "PJM Warns of Rolling Blackouts in Washington DC as Data Center Demand Surges",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTHRDNnRsTXJpdmlqU2RYNHB2YllySVhJeVNlZ0VVamRzRXVIVEFQNldoM1ZKci1ocDlaUlYwQlBONGRiZEtXTzg5cmw1ME5iWG9VbWF0ZkprcXpndC0tWHUwV1Q2cFFUNjg5eHRCUThtMzU2eEF2cHZhcjBEMkxtSA?oc=5",
-          "source": "Aktualita.co",
-          "published": "2026-12-20T17:17Z"
+          "title": "Sunbelt Solomon buys IOM in third power-infrastructure deal",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcXJBdEpkS0FLcjloM19NaHdoUDh6bnRNbkpnTnBwRHAyOGxWbE1FSmNIdXdEWWM1QlpTOUFYUTdidVRxV2Fsd0x6MnNSQUZoNjdfaENRQzFxMHI4Q1BwM0Utc1RoekVNWnZoTmc5akRjOEp5ZDRqWk1Tb01TVE12enJqV09qWF9QX3BkSlBzcVlDcUIyY2Rkeg?oc=5",
+          "source": "Dealroom",
+          "published": "2026-12-21T18:17Z"
         },
         {
-          "title": "PJM warns Washington, DC, may face summer power shortages",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNalJBSWVVaVY4cEtySXo1dTdpNldWeDJzd1ZsNnZPLXRPQXNBdFBjTmxUMFlibEtGRW5KcXRsZThEUXQtZFd2Q0xDcTZhNGs0Q25HM3N1dzY3RFlvY3M5YnFUbUFTX0F0cEwweTlvOGNhSHlCZnc5VWFDXzZQdVFuNkJaQTQtbXVvaUd6Z1pwdlNOaUtDbnJ0d0dVTUhpbnNYWUE?oc=5",
-          "source": "NewsBytes",
-          "published": "2026-12-20T12:16Z"
+          "title": "PJM Warns of Outages by 2027 as Data Centers Strain Grid",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeDN0Q2tJd1ZhMUU1WE1vZTFWeEE4bi10MkNVMTVmeXNoSlN4QlhVV3A2M05vd2JDNm5Zazl4NzE0M1VuRElacU1mX0YwUUYzeEdueFdEWWRCTkNMaEptRENPQlVUTjNqODZsQ3pvYUZuNHJHUnFtU21kODVLTmVoajRB?oc=5",
+          "source": "the Electrical Distributor magazine",
+          "published": "2026-12-21T16:43Z"
         }
       ],
-      "thesis": "Data center demand surges are straining power grids and causing warnings of rolling blackouts in Washington, DC, alongside new minimum grid bills for large data centers in Texas. Capital-flow or positioning trends are currently unclear from the available data. Sensitivity to interest rates or liquidity is also unclear based on the provided information."
+      "thesis": "Grid operators warn of potential multi-year blackouts and outages by 2027 driven by strain from data centers without changes. Capital flows show expansion in transformer oil supply and power-infrastructure acquisitions to support substation capacity plans. It remains unclear how sensitive the sector is to interest rates or liquidity based on the available data."
     },
     {
       "id": "biotech",
@@ -109,31 +109,31 @@
       "isFresh": true,
       "news": [
         {
-          "title": "FDA Approves Novo Nordisk's Glemway, Setting Up a Showdown With Eli Lilly",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYNUc0a0hTTXlObGZHZW9yd24yZ01sc1RhNUxYRXVRVTlrZ0I3SHBDajk5RDZFS0JYM3JXMmN3R1ZzMjFheHh1YVdKN3RxN2lIb0FwQ1FlUG5udm9EclFCSTk5QXhld1hYa0dkTUZfbEV6dzAtOXc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-20T18:50Z"
+          "title": "Ipsen bets up to $880M on experimental blood cancer treatment",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR0gzcjBJRWR3N1l0VXcwQ1VaVTktRlM2S1Z5YTlMQVcwYTI5WGs2SXRpSmdOUjNkLVBjMFBUdDZxbkRYWjZwZ09DQlo1eVZlTFMzalFMbEhUOGg1MzBidnB6YzZIYk5Pbm9TX1NLZGxQM3hUZTl4RVVKSzVjdFZIVHlRZ3VveUp6WjgyU1VEVzZFLTZSMjBMODdVNFZxMmMteVM2NDRYaGIwSU1N?oc=5",
+          "source": "European Biotechnology Magazine",
+          "published": "2026-12-21T17:40Z"
         },
         {
-          "title": "FDA orders new warning on Ozempic, Wegovy, other GLP-1 drugs over rare eye condition - ABC News - Breaking News…",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUU0cTVTSjNxanJ4WkdyRWQyT050MGozbTdhdW1UR1N6aWxnS1ZpS1htVFdzcmtWSS1GLUoxeEoxVWZOU0J6TjRzSWdldWtOaFZvYVNlMTFDY0M0dFJ4MDAtTnZEbTJMcjEtZTlMalhDUWhnTGRYQmtlbzRCR3Q4Wkg2d1Z4aW9tMTF1bllVVGgydGVYY0lJUzJNUdIBoAFBVV95cUxPYTdaNm5iZ0kwc1FQWGp3VEhrQTNIWlBtVmxselFYTDRicXhZUGlQN1RBWHRWOWNVVkNMbGdnT1FoMWNyTmdraV9zRmtVaXJMdDhMZ21GMVFsTk5GVU83NVZncXRvbnN1b0V4LUJwY2JTbDlFcngxOW9RRlo3QnlxcjVDY0FYNnZPYWk2VVUwMTFYT1dEb3dYeWY2ajhuV2U2?oc=5",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "published": "2026-12-20T11:13Z"
+          "title": "AbbVie adds experimental obesity drug to pipeline with Chinese licensing deal worth up to $2.2B​",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWYxQjUyMExNdVFqRGdHM2JNektfRzUtUW82YlVSUDN0eWZTVUIwSzZqb0Z5WjJtQnJuRnh2c0VqOEdlR0NOZk5xZDg5aTZxYjJXb2cyamdpcjVIMWhKTmlSQTVScUZjNDVkdGlrdUxvYnpMRTFLMDVTN0pjXzVzUVlDeXFKeUlpbVNGQ19VeERfd1MzcWlHUzFYZnN0dw?oc=5",
+          "source": "Crain's Chicago Business",
+          "published": "2026-12-21T17:00Z"
         },
         {
-          "title": "Pyxis Oncology Reports Responses in 13 of 22 Patients in Early Cancer Drug Combination Study",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMlUzQXM0blVSMGVHbGdMTk9lMEp2LWdiWTlyODhENlNxX1pndUczWllCYlFCSlNFTC1sblZHTmhLbDBkdFA4QXdzNnV2aWdSaTZiZmpBVmxieDB4Q3otM1pTeFRkeG0wSGpheS04ZUJjTmtuQUo5eDBrT2dJZktzcDZBdlZscU51UXNhOUs4OWhZMDBNYzlWX3RmZkVyRVFBd2VLTkVXa1dDeFlzb2VNQ1FHOTJlaUtuc0t0T0dIQmpxMUhPTUhucnBFRGp6NFN4UUhWblhyUF8zVzM2ZzRXR2JMbFA4UWFM?oc=5",
-          "source": "TradingView",
-          "published": "2026-12-20T05:12Z"
+          "title": "AbbVie Inks $2 Billion Dollar GLP-1 Deal To Take On Novo, Lilly; Viking Dives",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMHVrM1lZT0V2TlRHZ2w5SXdTNlVkc20wZjVmQTZRVzgxS2kzc2dlNTNyaWxsUHlPVlM4TFBXUzlhcENVRTA2N1BqRFFPVjZmVnVCSEQtczBnUnZLTnpHNzY0LWN2bUxMNHhIN1NrWkFjZVVZTjVrdlBsSFhhUFFHS0QtMVlTVmtiNlczRDBGVnpzOHRETm5UeA?oc=5",
+          "source": "Investor's Business Daily",
+          "published": "2026-12-21T16:06Z"
         },
         {
-          "title": "TuHURA Biosciences Reports Early Cancer Responses, Sets Sights on 2027 Data",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNektacExQbm85S0lmXzNIN1pvazNqOEl6QkZsZDd3YnZZaHUzRzdDNGF0WmROM0VnZ0NZb0psMzN5VW9JNzZQN1JEZ1Z6aERHNXkxeHBIdHpxY09yWkdOaWk1ektzSk0yTThNVXdqZ24zWU5jT2xSV25xM2pETENvdGdjbHFHMm1CeFRpVmJKVk43Q1NGVFkxTGxNazNHZG5qN19Qd000STktT1cyNF9JaGZLRDBJZGZxVlNrMFgwd1BoZkgtZFVCWjE1aWRha3F2?oc=5",
-          "source": "TradingView",
-          "published": "2026-12-19T19:12Z"
+          "title": "Big Pharma Deals to Keep Biotech IPO Activity Soaring in 2027",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakFtTzhYeFFqSlk0Q3pUQnVObmFhS0trYTBXdGM3VWxRekQ0MlVVOVFfLVJ0VEVqVF9mWURZNTdETjFNeHZ4ZTJoMnF4c0RReGVjR2k5QnVkSmdZS3pKS2hGNGw3Sm5TVWFoaWgwalRhZm45TFYxSkE2djBzUjFIaFZlZWFyMnZCSXVxbVZyNW1PN211dlpxRXh4anl5LUY5a280TEI1dE9uQk5ibFVCMFVn?oc=5",
+          "source": "Bloomberg.com",
+          "published": "2026-12-21T13:30Z"
         }
       ],
-      "thesis": "Regulatory actions involving approvals and safety warnings are driving sector developments alongside early cancer drug trial responses. Capital flow and positioning trends are currently unclear from the available information. Sensitivity to interest rates or liquidity is also unclear based on the provided data."
+      "thesis": "Big pharma licensing deals and pipeline bets drive the sector, though it remains unclear how broad capital flows or positioning trends are behaving outside of soaring biotech IPO activity projected for 2027. Sensitivity to interest rates and liquidity is not mentioned in the headlines."
     },
     {
       "id": "quantum",
@@ -142,31 +142,31 @@
       "isFresh": true,
       "news": [
         {
-          "title": "Microsoft accelerates post-quantum encryption timeline to 2027 after NSA warning",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOUFCV1NHMUZIRFRLOWNISWh3YzR6TzlEUXlQRG01bWw4YnFOdFh1ZUVMQ0FWOHV4QXhheHViNEQyUHhQRU82cDVFVTRLWmRDQkVlMTNNZmRVWmw1NUNOQVRlVUJvdHZlWFpzM0o2ZUhjb0k1WlZTbDA1V2hhUnBqejY4S1U5T056ejBCLVRJNWdCSE1xQ29wUEZKVmZHeldkOGU4NGlfM091LWJNNjdVYUR3S19DMlZiY2VMZWs0RXE3UEplckZQd9IBzgFBVV95cUxPMUlJdVJUdVA3UWhxbDRCcXRHWXFtSnF5LUdXd056YS1FRWtRdGtYaU5zblhKNUNmYzNENmNiSkgyUll1YWJmaEZscFJsamc0bndBNTl4TURfelRmRjNTUU1ySEtUMEdEWUhJV1hHdEhfQnVCYTZFaFFLZFk4b0l5UFBESWdWQjBKYjdEWkhsNUFHa0lpZXRhQ3ZpeENGeTVjcHVJa2JtMXpYTEZUeExjVml0TVFQVDZLRS1OT3lLWEwzRE4tTS0xUF9VZzdtdw?oc=5",
-          "source": "TechGig",
-          "published": "2026-12-20T01:38Z"
+          "title": "Microsoft accelerates post-quantum cryptography transition to end‑2027",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FRUtDVGJoX1JBMW1ZdEMwQklpWC1DS2RNVDlCclgzczIzdWR4NEJLRGhJVkVITjM4MER6WlduSWoxWjlXTlpJS1I1akxpaDBLeWhBNXZjQUp6MTdBT2xLel9Ib2gzajJvUGVTZEZuVS1raThBR0t1UXAtVks?oc=5",
+          "source": "Digital Watch Observatory",
+          "published": "2026-12-21T09:50Z"
         },
         {
-          "title": "Microsoft Moves Up Quantum-Resistant Encryption Transition by Two Years to End-2027",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CYjd1NHRld3RDbzdCdTJoemNMNHRfbjZyY1U5czQwY0ZvdjY4elpCaF9KX0pyYTVFVFdER0ZGejRrUDB3dm8xcGpIWVU5TUVLVzAyY2xQZG80Wm04VllXNW9MOWxQUkxnZE0yeG5Sc21feTlxcHc?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-20T18:08Z"
+          "title": "NTT DATA, NTT DOCOMO BUSINESS Expand Post-Quantum Cryptography Migration Support for AI-Era Security",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONnE3N2RSYUdnZ016VDE4bXNPZTVqV05SeEgwRjVGdENlc3VjY21FQ1c0Wk9UM3FqWUxVM1owTzdGY1pnLWxfZkhqNjVVajF4Z1lvZ25fS3k4SW1TQ3JRUEExVU50VVd2WUNkMUhXZEpJTlhnRGQ2ZU9KRVJrNlFaYnI4NzExOFhFUHVSazllMVpvSjctMjI3WldBU1JjeVlnX3QwTWRMTmVDUE9LWEgtMEk1MWRuYzQ2SzdkcW03eklhdXJsajNmVFU2dlNFcmRnbGI4MExMcW05R0lYRU92ZS1pVjFmTXJnQkE?oc=5",
+          "source": "The Fast Mode",
+          "published": "2026-12-21T22:56Z"
         },
         {
-          "title": "Microsoft advances post-quantum security deadline to 2027, citing AI risks",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTloyNl9JQVIwbV9wWTRkSzZ1Y2FoTG0yOWt1SEFCS3J4QU5Xa1E5Q0h5cFVIZ1p0UmJQLWFZYW4tWmxrQzFvYlFJWHBhOEpPQkdKbklqMklwTmhBYTdIQWVKT21idFlfaFZwSFpsNVg2WDV6N3daWW1VS3RxZWMyYkM2QjlTOWUzRVUyX0tQMkctUllTSXZPTkppaEkwZmlBYndfUHZ5MDh2NEFrdFZMMDVtOVl5di0wODlSTGVCVlpsQXpjUGgwNlZZUWlHSHBPRXfSAdgBQVVfeXFMTTJaNWtJZklFam84eGluS0F2T3lfMlFFaHA4TU1ZOGJEbTJXZnIwblhzR1F1Z0hwR0ZzczFTRlEwNHkwd1RGMm1uY0NJVXpFanlVRUtSRDJsWkVYRXdBVW8ydEtmR3NadTBWTjdLSmR2Sy1TSHlrVXVKTDJUcWhuN2ZWbi1NLVlYVVhmZDczVUYzV1NrSHdqMFRBN2NtdW14eTRuNGR2NldBbnZDVzVuLTYwZzNqbGloYUZUOVNJRHhwZkFKVUl2YzlQaTJuZmp3R2UxUFUtanA0?oc=5",
-          "source": "The Hindu",
-          "published": "2026-12-19T12:22Z"
+          "title": "News - What businesses should ask suppliers about post-quantum security",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSDBMNU1pOHBQOHdGblZaX1VqMGtEdlNZV1RfU2dfcV9yd3RMbEpWYzlPR0lvaGlHQ01hN2lXZ2lrY2FPdklvcnN2d3JOM1FDVEM5bVdtS3BkZTNzci1nUVNRbmpVWW9MZ3loU0UwM3oyQk9KYlByTmREcWphQ2Q4Z1RaejB5WktNbVhVSlNrZlVBUEVLZGluU2NyeDRsS3FX?oc=5",
+          "source": "teiss",
+          "published": "2026-12-21T15:31Z"
         },
         {
-          "title": "Canton Network Integrates Post-Quantum Transaction Security",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYkprTGdFLWQ4ekpsajROZ1ZmclhzUHlqb1d6U0tNYWcyS1RGTjRQekJsdkdBZWotZmwxeS1Qdjh3Y2tQMVNKUWRaNVAxZnd5LUxiOWZpQVlCZnY5Ym1RNm5fdzlaZ0QtYzc5MWx3NEFQTVpaWHV0ZzUwNTAzR0VuYmRjY3ZrSFhIa1pN?oc=5",
-          "source": "ForkLog",
-          "published": "2026-12-20T11:52Z"
+          "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlJfb3U0V19PNnhwanJjQ3MydEFfUTBGT0FmczJVRktQQmdEdTFlZWhTMU05RXR2OHlFMG1FUEtoZGdSaWNtMU5nenBKTzFfanRoemlYRnFJZkFTMmFIYUtnSVRLLUQwa0R2NmdPWjI1ZHdSWnVtR3RzMkZNLU4wQk9KRElvaWhsOXNsdFlnV3dpWWpfOC11a2VGMFJwUmNsenA0ODFlc2o?oc=5",
+          "source": "Engineering at Meta",
+          "published": "2026-12-21T17:06Z"
         }
       ],
-      "thesis": "The main driver for the quantum sector is the acceleration of post-quantum security timelines by Microsoft and the integration of quantum-resistant transaction security by Canton Network, prompted by NSA warnings and AI risks. The capital-flow and positioning trends regarding this transition are unclear from the available information. The sector's sensitivity to interest rates or liquidity is also unclear based on the provided headlines."
+      "thesis": "The main driver for the quantum sector is the acceleration of post-quantum cryptography transitions and migration support to address AI-era security and supply chain preparedness. The capital-flow or positioning trend is currently unclear from the provided information. Furthermore, sensitivity to interest rates or liquidity is also unclear from the provided data."
     },
     {
       "id": "defense",
@@ -175,31 +175,31 @@
       "isFresh": true,
       "news": [
         {
-          "title": "Congress Just Broke Its 65-Year Streak of Passing a Defense Bill",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPblRZMGVvYlA5a3NMMnJwN2s3RW54Slg4QVFndnNZcUFob1h2d0xNQXBBY2RJM25nYl93NS00eHpYbVRDT0FJaTRHWW0yNW5PV1RFRVYzTURfakhaRWdRZEUycU1xY240aG5IUVhnTGlqZDhURzdWcVRWSWV2aU5HZXRfbG00UUJFNldidnhKb1pWUk55Q1FOSUlwWkpoSjFXNzJpd0RNNzRKaXYxUFZtaGFWdnBTdGE1MkxXUw?oc=5",
-          "source": "WSJ",
-          "published": "2026-12-20T16:45Z"
+          "title": "Bodyguards and burner phones: European defense firms step up security over Russia threat",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQTNxRGJGdW9UMHZma1d5ODZLeVRpTVNsLWpGak9ZQjI0RDkwS3RVREtzaXdfVTMtSFV0dFk4ZDRpY2E5WXBjdmVaUThTdThlN3gwRTN2V3NxbHYwOXpUT2p6Qzc5clFONm9ZeFBZM3duZFVSbUFkLXAya2tfTF94UkMxVi1OOFotNzVSZzkxcnhFUDJzTEI3U2RLV1dFVXVnZHhFN0J5VllYeG1IeHFMTENBSUJOa1NuRGpyc1pKMFVLWWptZmp1c2xpY3ZyeWFiLW5aeVF3?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-21T07:27Z"
         },
         {
-          "title": "U.S. Senate Kills $1.15 Trillion NDAA Defense Bill in 56-42 Vote",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTNRQUZTWFYyV1FIVm10eERXbnROTFhpNjNFUmZ1UEJNU2U2aHNIYmhkczI0cmJLcHNMMGlvZnY5N1NYM2F1aXdBeXBLZE9RQ0xIQWZ3a3hoNUd6S0ZhUDlJTFhGYTctcllKZ1g1NFFIU2dKTzhxZW51bjUxbW5raWdzam9aQVZMR2pNUlBLM01adHF1YU9iYlpNRk1wVnlYWjF3NzVtYk1ZUXhEU2QzQzVidnFOcldC?oc=5",
-          "source": "ClashReport",
-          "published": "2026-12-20T16:25Z"
+          "title": "El Segundo hypersonic aircraft startup scores $900-million Pentagon contract",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLWtfRy1yZVhyWFhuY0pSWmxOcU44UEVuY3RSWEpXQWZrNENuS2FULUE1Q29uNmQ4eWdxQ0NNV0RQTEd1UHpOT2tfZC03MzBLM01QZ1hkYnQ0UzJMbXQ2N3lFdWZpWnZjNUVKSVoydW5oTEVEQmxTb0JMS0JDTEhkVWUyWVZqSVU4R3hxNWJIS0xERHBGVzdUZ2IxVDh0R0hGb1RXOVVPaVpJVlRCSWZHTXRLR25iMjYzbEg5d21LOTNVNHM?oc=5",
+          "source": "Los Angeles Times",
+          "published": "2026-12-21T18:21Z"
         },
         {
-          "title": "Germany Approves EXTRA Missile Procurement and Domestic Production",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NbmFOdWlrLVVWRGpHTHpjMzI5ZnFYd0dQTEF0M085SWRNVnE1YnVMcklzVWotNWV2bTk2YkNrQWtTS08yZEhOeTFNMTFFSmZKY3F5QjFvVW4?oc=5",
-          "source": "Israel Defense",
-          "published": "2026-12-20T15:01Z"
+          "title": "US Air Force Awards GE Aerospace $44.8 Million to Boost F-15EX Engine Production",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTGd4WXBvamdFaVo4VmxWMXpteklPQzFvcDNZZEUyU2xRZmlyaXFpR093a3FaMnU5dm1xb0VIZElNLXdMRlllNGk4a0lQT2x4QkVWRjUtWFAyRU5pRzhuTElVSjd6WVlfZzdaZi1XRC10YWlyOFdadHpFTmJjTHE0NHpyalJCMU8tVDRfemhhWVdnUVI5WFVZcUpmT09aX2VwbE80aEItZXVaSkJrczBXeFBYRUVxTHdT?oc=5",
+          "source": "Aviation A2Z",
+          "published": "2026-12-21T22:07Z"
         },
         {
-          "title": "Putin's Closing Window: Why 2027 and 2028 Are NATO's Most Dangerous Years",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83SUxVQmV6N1Z6Z1JMcndKT0hsMFRKbmotdmZIQ0FWZXpTbXV5ZTd2NnVSc2FGODBfaDlabVlxRlZaaTdIeGNRanVwcGRvX1pMQ1N0aGxvOEdzMEN2OVI3M1EzZXNzMWtDb1Fxc0ZUMi05UQ?oc=5",
-          "source": "Eyes Only with Wes O'Donnell",
-          "published": "2026-12-20T16:18Z"
+          "title": "EU pours €61.2 million into defence amid Russia-Ukraine conflict",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0duV3JQdlVPRUd0MG1tZ0pxemkyNG83WE5CUEt6YTZCcFItbXBDZE5jNDNQd2lYdlZsLWU5cnhQd0paVWRyUnpHbmY3TXF3czhCOFA0R3FKZzF4bW5LOGFCLTQ4UTJFcUN4NEVrOTBVbFdqdk1EVHQwTUxkRUF4cGtLUlJrVDUycUdjbTR6SDI4eHFBTHZMYjF3Qk02LUZtT3ZoSE1Ta9IBowFBVV95cUxOYlhpQjJsei10ejJWd3dyNVVxMGNlSDhQbXAwRUFSTDlhNm1EOTVaMHpaRFBUVTVJeUkwdURLWDJtVUFXZ3RVRVdvME9GeklNUENuQUJPSEx1S0VvSWdCQmVhcklPNmJCeHpKRlZqWGQzQWNTX3hib3Z1N2FaaHpLcTNhX3FrNWg3VGRYdmJpWFRIWTBtczZUUUVVa1lxQTVXSDRj?oc=5",
+          "source": "The News International",
+          "published": "2026-12-21T09:44Z"
         }
       ],
-      "thesis": "The main driver for the defense sector is geopolitical danger in NATO alongside Germany approving extra missile procurement and domestic production, while the status of the U.S. defense bill is unclear. The capital-flow or positioning trend is currently unmentioned in the provided headlines. Sensitivity to interest rates or liquidity is also unclear based on the available information."
+      "thesis": "European defense firms are stepping up security over the Russia threat amid the Russia-Ukraine conflict. Capital-flow or positioning trends are currently unclear from the provided headlines. Sensitivity to interest rates or liquidity is also unclear based on the available headlines."
     },
     {
       "id": "banks-lending",
@@ -208,31 +208,31 @@
       "isFresh": true,
       "news": [
         {
-          "title": "Wells Fargo Is Down 17.6% in 2026. Why JPMorgan Just Upgraded It Anyway",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVzU0emlQa3hDbHdGVzlPdHV0MTdoc0lIZUswbnJCSHU2dzdCSzJtSkRCMHhzcldkYmVYQ2JlWEM4XzRnRnJ3LS1xQnNzNWI4bi1nOVJaWWJKNkJ4OGhzYkhkUWNHX3RENUp4Szkwa0pkOW9RNnloaFBhVFhuWXpuSzdBcXRIU2pHZnoyTUdwejRVVUo3blRNSXRmMA?oc=5",
-          "source": "TIKR.com",
-          "published": "2026-12-20T20:20Z"
+          "title": "Check out The Goldman Sachs Group, Inc.'s stock price (GS) in real time",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9jakJSMm9rQ3NqZlQxOUpQV2lfTFV0TjVQQ2duY01GWjhKWkREeElHVHJTOVlMd2lCeVdfVmlpVE9iZzB1?oc=5",
+          "source": "CNBC",
+          "published": "2026-12-21T14:11Z"
         },
         {
-          "title": "Goldman Sachs Is Down 10% in 2026 Despite Leading the IPO Boom. January 19 Has to Show the Fees",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSEFWU09KTlh4VFFORkl3RklITGp0RlkzdkV2a0RoNzNaN3kwZ1VYa3pmQml0YzQwc1hycnlvc0NPVTJma0hlblBxY1g5bEp2RVR3Z21KcTUxTm0xd3FObjJzeXRFaDJXTkMwVUZkampBTTA5N3puRFNPWV9EWlp3Z0h3akdFUTZxcVNfWVU4VHVJSC1BVkJBV1VBN3A5d2tjV0s5T1BhaUJDbUJZbDJTZjlXVjQ2U29xT0dmM3pUR0t0RDVIbXZXMWtJc3hyUWhyQjYtVHo0dE1WQVFHbzNTSkJ5YU5BRTRPak41a2RwcEVLR3h3SVh6Tml4cmtWYkk?oc=5",
-          "source": "TIKR.com",
-          "published": "2026-12-20T16:13Z"
+          "title": "MS Stock Price | Morgan Stanley Stock Quote (U.S.: NYSE)",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYTFlxZWdEa1JLeFBWcGJWYnZfeW5fbFNMTUlkbnVXUlFqUVBoQ1lhb194a2dOWXB6aFJkNWhDZU16aDdrX29MZFZKUTZtVkc0cGd5Q3V0WmhtZw?oc=5",
+          "source": "MarketWatch",
+          "published": "2026-12-21T14:50Z"
         },
         {
-          "title": "Oppenheimer Sees Citigroup, Wells Fargo Leading Bank Stock Rebound After Bear-Market Plunge",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JZ2NhQWFPaWZKYkVuNTh4TTIyNE9oLVVlYy1jQm5PdHBWT25OTkU3RWxfOW1wc3M2b0lnN2VlQ0VrZ0hIUjB6QTA3dU5zQWNENUVyemp6RjJDYXlTeTRpWWRET2dQQXdYc3E4R3JkczFIamFoQkE?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-20T00:55Z"
+          "title": "2026 bank regulatory roundup and what to watch in 2027",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3FaU0NIQ1VBU3Z5RHJ3LWZzMF9ZTFdCQ3ZDd05fMjE4TFBERmhDdUpUSXhyeEJFWEpubEdNZnVCQVMyeFhwSFBCcmxZWTBESlV6Y0pxUDVVOEEyU1RFd1kwTGFvM3VoQ2Zub05qQkhhRkYzS01ybENVZ3A4Rm1jemF0dnBtVHlQT3ozUUVRd3ByQQ?oc=5",
+          "source": "White & Case LLP",
+          "published": "2026-12-20T12:00Z"
         },
         {
-          "title": "Ten Wall Street Banks Weigh In on 2027 U.S. Stocks, With the Most Bullish Calling for the S&P 500 to Hit 9,000",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dTF3dURLV003MVBoWGVvQ2RqOTB1UmpYeGhVZVROU2xrRXhtNTh2NFR0NHo2VVRqa1hXVUFnaUprcjM3TXV0NC1ZQzdZYUhHcUhaNEdNR1ZVSVVyQzU2T0NwTUJ0bU0tSVdib0R4NVphZjlTbkE?oc=5",
-          "source": "BigGo Finance",
-          "published": "2026-12-20T18:42Z"
+          "title": "SPECIAL PUBLICATION: Community Banking@50: At 50 Ghana’s community banks must turn community trust into productive…",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPcWhhdTdpRDVzdnNGRklpOWZKSzFwT3MyTVNNaEhTS25wekZBMm9mNVFEWWlPOHF2c09QaXpNcm5nQ1pVQkpDTEpYNFcycExSdzc0dDZPUFVaWElXMFAtbFlHbTZERVRWb3RhNFBBcXBqYnRweVpSaGlLUE9uVTBsTHBmZ2dNUGRJSjRpTHNFXzVDMTJfNURpQTdUUkN2Nlp0VFkxeVRuZEFteEFQN2hlZWt2SThPcTNNUnZEbWRpd1pXUXhpWWVzcDkwZC0yaEJlUlFiSUhjM1RkMGlRSEJxT2dxSnNzblRPczlMeHE1ZDZ5elVRcVE?oc=5",
+          "source": "Business & Financial Times",
+          "published": "2026-12-21T10:21Z"
         }
       ],
-      "thesis": "The main driver for the sector involves major bank stocks falling amid bear-market plunges while analysts foresee a rebound and weigh in on future U.S. stocks. Capital-flow and positioning trends show upgrades despite steep declines and leading the IPO boom, though upcoming fee disclosures remain a focal point. Sensitivity to interest rates or liquidity is unclear from the provided headlines."
+      "thesis": "The primary drivers and bottlenecks for the sector are centered around upcoming bank regulatory roundups and the evolving landscape for community banking. Capital-flow and positioning trends are currently unclear from the available information. Similarly, the sector's sensitivity to interest rates or liquidity cannot be determined from the provided data."
     },
     {
       "id": "energy-commodities",
@@ -241,31 +241,31 @@
       "isFresh": true,
       "news": [
         {
-          "title": "Coal Plant Retirements Expand to 60 Units, Equipment Shift Accelerates; LNG, Pumped Storage and ESS in Focus",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fdEdHOFh3M2FwYWwwSk55RnZIeXQ5clp0cTZoa1RPazNFcGEwUURxVmZuZ0lGTEs5R25meVkzT29RanpKM3Fjc1otNmQ2d0Zmd1A2VnpR?oc=5",
-          "source": "뉴스1",
-          "published": "2026-12-20T21:34Z"
+          "title": "Oil Prices Rise As Middle East Attacks Raise Supply Concerns",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVFdRNGlUbVJjYjZ6UkxlWWVrcGh1Rll4Yk15dGVIVW1MR1pneldQemhyRm1ycTFBanU4ZDdNMHN0VWNvS2JTbnVfY2pPZXJhbjFxZC1Pa0t3YXIzdnFZZ0RpZl9DaDZYR3daZE80aHdodzk5cDNMWE5UV1RoTHd2bA?oc=5",
+          "source": "WE News English",
+          "published": "2026-12-21T08:29Z"
         },
         {
-          "title": "Market experts tip gold, copper and uranium stocks for 2027",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNUdLTVp3elZyQ1hqN0FMdUw4SVVMUV84dzFLdWJiS2FyOGcyU2dsSllOWDV3Y3JiRUxtOW81aF9HZjIwTE40ZmFiRUVOMzZRbEl2NkdTS0Z1el9EbUdTV205VDZNRVdiS09zWlN5MGt2UWZNRmMwVzA2VlEtWUQ1N1BFazZtdENXUjdGNEFMTk9sUnhkbnVsVnZFX3U2R2tpSWlqdmREWkZvcVJHbm1IQVNicHlMU1pvYmRNNW1kNzRBdmFCUGVjVnpxM3VoRFRzRE4zeFVOYU9IM1VZZFpaX1lmUGNzMnJHeTFXS1JpeDNZRzEyWkNuU2w2Z09hMEViX205bmE4S1FEeGxFZUVB?oc=5",
-          "source": "Gold Coast Bulletin",
-          "published": "2026-12-20T19:29Z"
+          "title": "TSX futures inch up on strength in base metals",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaXo1X3R6Y1FhM1AwZFFSLWJxQ011LXRMc3NVeWU3SV9jdWdCMklxYlhOMDF3T3E3MVp2WG9Mbkk5NVljc2E2TjRtS04yQURuTUl4M1VSWTBUbTRlNFZVT1hHVFdrMUVfUGJRVkJ1Smx2aUpqUTNBUVJHX2Nfa2tsN0RwQnhmeE4zRlRTZnBFV3BIUnFqZHc?oc=5",
+          "source": "Reuters",
+          "published": "2026-12-21T11:32Z"
         },
         {
-          "title": "All Commodities Insights",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55eXFtRlhweWNWd21la2drSUlKODlFZjh2RWxtMXV1OXZ1YkxiRzNVVXk2WEFpM2t6RFpBSFdDVFktanlxVkppTFVvSFNQOEl5OFdGVmhzTmVTcmVhR2xyYTNzYXhPdWM0a2paejMxQThSOHlf?oc=5",
-          "source": "Bloomberg",
-          "published": "2026-12-20T12:17Z"
+          "title": "$81.00: WTI stays below this level despite shipping attacks, Jeddah drone strike and supply risks",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWnBzWW4tS2kwUzVCMnB5cExVbmFsMURWUGZodkpkMThyWFFtVGtMNlc5ckd6WENpcW9fSHlsams2X0R4c0MyRDByLVNpUEtZR0NVamk4ajk2a3V1Y1FlQ2VtQm4xcng5N080XzFxN0haeGVWYVAxMExMX3plbFJjMUlhQjJ4d1Y0QkdUZy1DRlQ2bUN2bV9LQlVsUzRGNDNjYWFqLUtHUXRhR1FYeUV4Y2t2RC1XaUV2VE1jeXRVRnpNVV9aTVd1ZVhGX1hkX2hoTEJHaEx1YnJudHdtbk5hdw?oc=5",
+          "source": "www.tmgm.com",
+          "published": "2026-12-21T01:09Z"
         },
         {
-          "title": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORXB4OGcwVFVYNEpZWXQzdEp0NU45bFJ2SmYycE5DeEFPb2ozM3VndzFPaDdfZzNhWjFZM2JCVlFlcTJRMmRndzZqd0xYX0RRbUlEVmRzZ0VKQ0c2S0FXbTFjWnBDVG9ROVhEYWtsQ2VxQjdVWHhPSlF2XzdqVGM4NGE2QTk1NVIwTDNRWENTNlBOWUU?oc=5",
-          "source": "EnergyNow",
-          "published": "2026-12-20T11:21Z"
+          "title": "SPR hits a fresh record low as Crude Oil maintains gains",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVTJCTExocWxQMXFEc21IN1JQYXNMenlqXzktbXdaMkhWcjVtNll0QVhDUkQtOHQwUE1KeGVTM1NOcFVkNlpBQnBxZ2hyOGNHV3pIVHk5YkJhRENGS19TSzkyUE90WDE0QnFoRFhYbFVoZDNVSEh1SjZFbzJwZkNuSmFIenlPdEE5OWU4X2F5eXBCdXlDZGpfSmlOWnZUaDZWUVRuakJub3NHa2VyUkhfcHJoQkV6R2R0aENaVDJyc2s2LUdvbkZrNU42bw?oc=5",
+          "source": "www.tmgm.com",
+          "published": "2026-12-21T16:59Z"
         }
       ],
-      "thesis": "The main driver in the energy and commodities sector is an equipment shift accelerating coal plant retirements toward 60 units while placing a focus on LNG, pumped storage, and ESS, alongside oil sliding as Middle East uncertainty keeps markets on edge. Market experts are tipping gold, copper, and uranium stocks for 2027, though broader capital-flow trends are otherwise unclear from the available data. The sensitivity of the sector to interest rates and liquidity is likewise unclear from the provided headlines."
+      "thesis": "Middle East attacks, shipping attacks, and a Jeddah drone strike are driving supply concerns and raising oil prices. The strategic petroleum reserve has hit a fresh record low while crude oil maintains gains, and TSX futures are inching up on strength in base metals. It remains unclear how the sector reacts to interest rates and liquidity, as the headlines do not provide this information."
     }
   ]
 }
